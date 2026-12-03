@@ -2,7 +2,7 @@
 
 Canonical brand assets and usage rules for the sqrDAO ecosystem. Use these assets in press coverage, partnership materials, event collateral, and community content.
 
-**Official assets:** [sqrdao.com/brand-kit](https://www.sqrdao.com/brand-kit)
+**Official page:** [sqrdao.com/brand-kit](https://www.sqrdao.com/brand-kit). Every file it offers is mirrored in this repo under [`assets/sqrdao/logos/`](assets/sqrdao/logos/).
 
 ---
 
@@ -10,83 +10,118 @@ Canonical brand assets and usage rules for the sqrDAO ecosystem. Use these asset
 
 ### Do
 
-- Use the provided files without modification
-- Maintain clear space around the logo
+- Use the provided files without modification.
+- Maintain clear space around the logo.
+- Place each mark on a background that contrasts with its ink.
 
 ### Don't
 
-- Alter colors, proportions, or add effects
-- Place the logo on conflicting backgrounds
+- Alter colours or proportions, or add effects.
+- Place the logo on conflicting backgrounds.
+- Redraw the pixel-form mark, set it as typed text, or stand in for it with pixel clusters or square patterns.
+
+---
+
+## Logo files
+
+File names follow the brand-kit labels: `<brand>-<layout>-<ink>.<svg|png>`.
+
+**The colour in the name is the ink, not the background.** `*-black` files have black ink and go on light backgrounds; `*-white` files have white ink and go on dark backgrounds or photography. (v1 of this document described the variants by background, "DARK" and "LIGHT"; the files have always been named by ink.)
+
+| Brand | Horizontal | Vertical |
+|-------|------------|----------|
+| **sqrDAO** | `sqrdao-hor-black`, `sqrdao-hor-white` | `sqrdao-ver-black`, `sqrdao-ver-white` |
+| **sqrFUND** | `sqrfund-hor-black`, `sqrfund-hor-white` | `sqrfund-ver-black`, `sqrfund-ver-white` |
+| **sqrAI** | `sqr-ai-hor-black`, `sqr-ai-hor-white` | `sqr-ai-ver-white` (SVG only) |
+| **sqrVOICE** | `sqrvoice-black`, `sqrvoice-white` (single layout) | |
+| **sqrNODE** | `sqrnode-hor-white` | `sqrnode-ver-white` |
+| **sqrBUIDL** | `sqrbuidl-hor-white` | `sqrbuidl-ver-white` |
+| **Web3 Builders' Summit** | `w3bs-hor-black`, `w3bs-hor-white`, `w3bs-hor-color-black`, `w3bs-hor-color-white` | `w3bs-ver-black`, `w3bs-ver-white`, `w3bs-ver-color-black`, `w3bs-ver-color-white` |
+
+Each is available as `.svg` and `.png`, except `sqr-ai-ver-white`, which is SVG only. sqrNODE and sqrBUIDL have white-ink files only: on a light background, put them on a dark panel rather than recolouring them.
+
+Also in [`assets/sqrdao/`](assets/sqrdao/):
+
+| File | What it is |
+|------|------------|
+| `sqrdao-wordmark-white.svg` | The wide pixel wordmark used in the website header and hero (white ink) |
+| `bg-dither.png` | The dither background for static social posts (5832×2856). Keep its pixel edges; see [DESIGN.md](DESIGN.md#social-graphics) |
+
+Sub-brand systems with their own marks (Da Nang Blockchain Hub, EMpower Founders Residency) are listed in [`assets/README.md`](assets/README.md).
 
 ---
 
 ## Sub-brands
 
-| Brand | Description |
-|-------|-------------|
-| **sqrDAO** | The community at the core of the ecosystem. |
-| **sqrFUND** | Community-driven investment fund backing the next generation of Web3 builders. |
-| **sqrVOICE** | The media and content arm amplifying the sqrDAO community's voice. |
-| **sqrNODE** | Decentralized infrastructure and validator operations powering the network. |
-| **sqrBUIDL** | Builders-driven programs and incubation engine empowering builders in the ecosystem. |
-| **Web3 Builders' Summit** | Flagship summit for Web3 builders shaping the decentralized future from Vietnam. |
+| Brand | Description | Accent |
+|-------|-------------|--------|
+| **sqrDAO** | The community at the core of the ecosystem. | none (monochrome) |
+| **sqrFUND** | Community-driven investment fund backing the next generation of Web3 builders. | `#4400FF`, in its marks |
+| **sqrVOICE** | The media and content arm amplifying the sqrDAO community's voice. | none (its marks are monochrome) |
+| **sqrAI** | The AI layer: agents, AI tools and automation. | `#A4FB0E` |
+| **sqrNODE** | Decentralised infrastructure and validator operations powering the network. | `#DA94FF` |
+| **sqrBUIDL** | Builder programs and incubation for builders in the ecosystem. | `#FFD800` |
+| **Web3 Builders' Summit** | Flagship summit for Web3 builders shaping the decentralised future from Vietnam. | `#FFC800` in the colour marks; Summit UI gold `#FFB800` in [summit/DESIGN.md](summit/DESIGN.md) |
 
-### Logo Downloads
-
-All logos are available in **SVG** and **PNG** formats. Download from the official brand kit:
-
-- [sqrDAO Brand Kit — Download Assets](https://www.sqrdao.com/brand-kit)
-
-Each sub-brand offers horizontal and/or vertical layouts in **DARK** (white on dark) and **LIGHT** (black on light) variants.
+The sqrNODE, sqrBUIDL and sqrAI accents are the website's BUIDL Stack colours. Use them only where that sub-brand is the story, with `#111111` ink; do not carry one sub-brand's colour onto unrelated sqrDAO material. Full rules in [DESIGN.md](DESIGN.md#accents-the-buidl-stack).
 
 ---
 
-## Colors
+## Colours
 
-The system has two modes that share one gold accent. **Dark** is canonical; **Light** is a warm (not cool) variant for print, proposals, and light surfaces.
+The core identity is black, white and grey. Two themes, both monochrome.
 
-### Dark (canonical)
+### Dark (default)
 
-| Role | Hex | Usage |
-|------|-----|-------|
-| **Background** | `#0A0A0A` | Page background |
-| **Accent / Gold** | `#FFC700` | Buttons, links, highlights, gold text |
-| **Primary Text** | `#FFFFFF` | Headings, primary content |
-| **Secondary Text** | `#B3B3B3` | Body text, captions |
-| **Card Surface** | `#1A1A1A` | Card backgrounds |
-| **Border** | `#222222` | Borders, dividers |
+| Role | Hex |
+|------|-----|
+| **Background** | `#080808` |
+| **Primary text** | `#D3D3D3` |
+| **Strong text** | `#FFFFFF` |
+| **Secondary text** | `#B3B3B3` |
+| **Surface** | `#222222` |
+| **Line** | `#383838` |
+| **Button** | `#EEEEEC` fill, `#111111` ink |
 
 ### Light (warm)
 
-| Role | Hex | Usage |
-|------|-----|-------|
-| **Background** | `#FAF9F6` | Page background (warm off-white) |
-| **Accent / Gold** | `#FFC700` | Fills, markers, rules (decoration only) |
-| **Gold Ink** | `#7A5E00` | Gold *text*, labels, links (contrast-safe) |
-| **On Accent** | `#181818` | Label sitting on a gold fill (same as dark mode) |
-| **Primary Text** | `#181818` | Headings, primary content |
-| **Secondary Text** | `#5C574C` | Body text, captions (warm taupe) |
-| **Card Surface** | `#FFFFFF` | Card backgrounds |
-| **Border / Alt Surface** | `#E4E0D6` | Borders, dividers, table cells |
+| Role | Hex |
+|------|-----|
+| **Background** | `#FAF9F6` |
+| **Alternate section** | `#E4E0D6` |
+| **Primary text** | `#181818` |
+| **Secondary text** | `#4D4D4D` |
+| **Surface** | `#EEEAE3` |
+| **Line** | `#D5D0C6` |
+| **Button** | `#181818` fill, `#FFFFFF` ink |
 
-### Secondary Accent
+### Brand gold
 
-| Role | Hex | Usage |
-|------|-----|-------|
-| **Teal** | `#3F7A6E` | Supporting accent — use sparingly, keep gold dominant |
+`#FFC700` is the gold recorded on the brand-kit page as the original website's accent. It is no longer the accent for buttons, links or labels.
+
+### Mark colours
+
+| Mark | Colour |
+|------|--------|
+| sqrFUND logos | `#4400FF` |
+| W3BS colour logos | `#FFC800` (not the same as `#FFC700` or the Summit UI gold `#FFB800`) |
+| sqrAI, sqrNODE, sqrBUIDL logos | their BUIDL accents: `#A4FB0E`, `#DA94FF`, `#FFD800` |
+
+Match these exactly when placing material next to a mark; never recolour the mark itself.
 
 ---
 
 ## Typography
 
-| Role | Typeface | Usage |
+| Role | Typeface | Notes |
 |------|----------|-------|
-| **Primary** | Instrument Sans | Headings, body, UI (weights: 400 Regular, 500 Medium, 600 SemiBold, 700 Bold) |
-| **Label / Metadata** | IBM Plex Mono | Uppercase eyebrow labels, table headers, metadata |
-| **Monospace / Code** | JetBrains Mono | Code blocks, technical content |
+| **Everything** | Inter | Variable, weights 400 to 700. Regular weight and sentence case by default |
+| **Code** | JetBrains Mono | Code only |
+
+The brand-kit page also records **SF Pro** (the original website's face) and an earlier pass used **Neue Haas Grotesk**. Both are licensed fonts that sqrDAO does not redistribute; use Inter.
 
 ---
 
 ## Reference
 
-For implementation details (layout, spacing, component styles, animations), see [DESIGN.md](DESIGN.md).
+For values, components, layout, imagery, decks and social graphics, see [DESIGN.md](DESIGN.md). For exact values in code, import [`tokens/sqrdao.css`](tokens/sqrdao.css).

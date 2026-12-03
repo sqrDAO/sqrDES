@@ -28,32 +28,30 @@ Import the CSS and read the custom properties, rather than pasting hexes into a 
 ```css
 @import "tokens/sqrdao.css";
 
-.cta {
-  background: var(--color-accent);
-  color: var(--color-on-accent);          /* ink ON gold — same in both modes */
+.button {
+  background: var(--component-button-background);   /* #EEEEEC dark, #181818 light */
+  color: var(--component-button-color);
   border-radius: var(--component-button-radius);
 }
 
-.eyebrow {
-  color: var(--color-gold-ink);           /* gold TEXT — darkens in light mode */
+.sqrai-cta {
+  background: var(--color-accent-sqrai);
+  color: var(--color-on-accent);                    /* #111111 on every BUIDL accent */
 }
 ```
 
 sqrDAO ships a light mode as a `[data-theme="light"]` block in the same file, so setting
-`data-theme="light"` on a container re-points the same variables — the palette *and* the
-component surfaces (`--component-card-*`, `--component-tooltip-*`, `--component-chip-*`).
+`data-theme="light"` on a container re-points the same variables: the palette *and* the
+components (`--component-button-*`, `--component-button-outline-*`, `--component-text-link-*`,
+`--component-card-*`, `--component-focus-*`).
 
-Two tokens carry gold-adjacent text and they are not interchangeable:
-
-| Token | Dark | Light | Use for |
-|-------|------|-------|---------|
-| `--color-on-accent` | `#181818` | `#181818` | A label sitting **on** a gold fill (button text) |
-| `--color-gold-ink` | `#FFC700` | `#7A5E00` | Gold-coloured **text** on the page (eyebrows, links) |
-
-They replaced the single `--color-accent-text` in sqrDAO v1.3.0. That token held
-`#181818` in dark and `#7A5E00` in light — opposite roles under one name — so a gold
-button reading it was correct in dark and gold-on-gold in light. If you are migrating,
-pick by role rather than by mode.
+sqrDAO v2.0.0 retired the gold UI tokens (`--color-accent`, `--color-accent-hover`,
+`--color-gold-ink`, `--color-accent-tint`) and the teal `--secondary-accent-*`. They are still
+emitted with their v1.3 values as **deprecated aliases**, so a page importing this file keeps
+rendering while it migrates; they are removed in v3.0.0. `--color-background`,
+`--color-text-primary`, `--color-surface` and `--color-on-accent` keep their names but change
+value. The full table is in [DESIGN.md](../DESIGN.md#retired-in-v200); pin to the `v1.3.0` tag if
+a page must not change at all.
 
 For JS/TS consumers, import the JSON directly.
 
@@ -63,10 +61,10 @@ CSS custom properties are namespaced by the frontmatter section they come from:
 
 | Frontmatter | Prefix | Example |
 |-------------|--------|---------|
-| `colors` / `colors-light` | `--color-` | `--color-accent` |
-| `secondary-accent` | `--secondary-accent-` | `--secondary-accent-main` |
+| `colors` / `colors-light` | `--color-` | `--color-background` |
+| `secondary-accent` | `--secondary-accent-` | `--secondary-accent-main` (sqrDAO: deprecated, removed in v3.0.0) |
 | `spacing` | `--spacing-` | `--spacing-md` |
-| `breakpoints` | `--breakpoint-` | `--breakpoint-md` |
+| `breakpoints` | `--breakpoint-` | `--breakpoint-mobile` |
 | `typography` | `--font-` | `--font-label-letter-spacing` |
 | `components` / `components-light` | `--component-` | `--component-card-radius` |
 
