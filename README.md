@@ -8,22 +8,23 @@ Central design guideline for the sqrDAO ecosystem. Use this repo as the single s
 
 ## Quick Reference
 
-Two modes share one gold accent. Dark is canonical; light is a warm variant for print/proposals.
+sqrDAO v2.0: monochrome, following the current website and sqrDeck. Dark is the default; light is a warm variant.
 
 | Token | Dark | Light | Usage |
 |-------|------|-------|-------|
-| Background | `#0A0A0A` | `#FAF9F6` | Page background |
-| Accent | `#FFC700` | `#FFC700` | Fills, markers, rules (decoration only) |
-| Gold Ink | `#FFC700` | `#7A5E00` | Gold *text* / labels on the page |
-| On Accent | `#181818` | `#181818` | Ink written *on* a gold fill |
-| Primary Text | `#FFFFFF` | `#181818` | Headings, primary content |
-| Secondary Text | `#B3B3B3` | `#5C574C` | Body text, captions |
-| Card Surface | `#1A1A1A` | `#FFFFFF` | Card backgrounds |
-| Border | `#222222` | `#E4E0D6` | Borders, dividers |
+| Background | `#080808` | `#FAF9F6` | Page background |
+| Primary Text | `#D3D3D3` | `#181818` | Headlines, body |
+| Secondary Text | `#B3B3B3` | `#4D4D4D` | Captions, metadata |
+| Surface | `#222222` | `#EEEAE3` | Panels |
+| Line | `#383838` | `#D5D0C6` | Rules, dividers |
+| Button fill / ink | `#EEEEEC` / `#111111` | `#181818` / `#FFFFFF` | Primary controls, radius 4px |
+| Focus ring | `#FFFFFF` | `#181818` | `:focus-visible` |
 
-**Secondary accent:** `#3F7A6E` (teal, use sparingly)
+**BUIDL Stack accents** (only where that sub-brand is the story, `#111111` ink): sqrNODE `#DA94FF`, sqrBUIDL `#FFD800`, sqrAI `#A4FB0E`.
 
-**Typography:** Instrument Sans (primary), IBM Plex Mono (labels), JetBrains Mono (code)
+**Typography:** Inter (everything), JetBrains Mono (code)
+
+Moving from v1.3 (gold accent, Instrument Sans)? See [Retired in v2.0.0](DESIGN.md#retired-in-v200).
 
 ---
 
@@ -32,8 +33,8 @@ Two modes share one gold accent. Dark is canonical; light is a warm variant for 
 | Document | Description |
 |----------|-------------|
 | [BRAND-KIT.md](BRAND-KIT.md) | Brand assets, logo usage, sub-brands, Do/Don't guidelines |
-| [DESIGN.md](DESIGN.md) | sqrDAO full design reference: colors, typography, layout, components, animations |
-| [youai/DESIGN.md](youai/DESIGN.md) | YouAI "Precision Gold" design system — the master palette and type on YouAI's sharp geometry and mono chrome |
+| [DESIGN.md](DESIGN.md) | sqrDAO full design reference: colors, typography, layout, components, imagery, decks, social, motion |
+| [youai/DESIGN.md](youai/DESIGN.md) | YouAI "Precision Gold" design system: the sqrDAO v1 gold palette and Instrument Sans on YouAI's sharp geometry and mono chrome (YouAI keeps these as its own system) |
 | [danang-hub/DESIGN.md](danang-hub/DESIGN.md) | Da Nang Blockchain Hub design system |
 | [empower-residency/DESIGN.md](empower-residency/DESIGN.md) | Empower Residency design system — 3‑week, fully funded founder residency in Da Nang (May 4–29, 2026) with mentorship, investor demo day, and content production |
 | [summit/DESIGN.md](summit/DESIGN.md) | Web3 Builders' Summit (LFBUIDL) design system |
@@ -48,8 +49,8 @@ straight from each `DESIGN.md`'s frontmatter.
 
 ```css
 @import "tokens/sqrdao.css";
-.cta { background: var(--color-accent); color: var(--color-on-accent); }
-.eyebrow { color: var(--color-gold-ink); }   /* gold *text*: darkens in light mode */
+.cta { background: var(--component-button-background); color: var(--component-button-color); }
+.sqrai-cta { background: var(--color-accent-sqrai); color: var(--color-on-accent); }
 ```
 
 See [tokens/README.md](tokens/README.md) for naming conventions and the full file list.
@@ -86,11 +87,12 @@ without it).
 
 [`skill/SKILL.md`](skill/SKILL.md) is the source for the `sqrdao-design` Claude skill. The
 built bundle at `dist/sqrdao-design.skill` packages it with all six reference docs, the
-in-repo brand assets, and the generated tokens. `dist/` is gitignored; build it when you need
+in-repo brand assets (sqrDAO brand-kit logos, sqrDeck slides, sub-brand marks), and the
+generated tokens. `dist/` is gitignored; build it when you need
 to install or share the skill.
 
 ---
 
 ## Sub-brands
 
-sqrDAO, sqrFUND, sqrVOICE, sqrNODE, sqrBUIDL, Web3 Builders' Summit — logos and assets available at [sqrdao.com/brand-kit](https://www.sqrdao.com/brand-kit).
+sqrDAO, sqrFUND, sqrAI, sqrVOICE, sqrNODE, sqrBUIDL, Web3 Builders' Summit: logos in [`assets/sqrdao/logos/`](assets/sqrdao/logos/), mirrored from [sqrdao.com/brand-kit](https://www.sqrdao.com/brand-kit). See [BRAND-KIT.md](BRAND-KIT.md).

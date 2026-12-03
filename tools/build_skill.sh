@@ -46,7 +46,28 @@ ASSETS=(
   "assets/danang-hub/logos/Mono_Light.svg:danang-hub/Mono_Light.svg"
   "empower-residency/public/brand/logo-a.svg:empower-residency/logo-a.svg"
   "empower-residency/public/brand/topo-lines.svg:empower-residency/topo-lines.svg"
+  "assets/sqrdao/sqrdao-wordmark-white.svg:sqrdao/sqrdao-wordmark-white.svg"
+  "assets/sqrdao/bg-dither.png:sqrdao/bg-dither.png"
 )
+
+# Whole directories bundled by pattern: source dir, glob, destination inside assets/.
+# The brand-kit logos ship as SVG only (the PNGs are 2 MB and add nothing an SVG
+# cannot); the sqrDeck snapshots ship whole, as composition references.
+ASSET_GLOBS=(
+  "assets/sqrdao/logos:*.svg:sqrdao/logos"
+  "assets/sqrdeck:*.webp:sqrdeck"
+)
+
+# Expand ASSET_GLOBS into ASSETS so every bundled file goes through the same
+# existence check, SVG validation and copy. Sorted for a stable bundle.
+for spec in "${ASSET_GLOBS[@]}"; do
+  IFS=: read -r dir pattern dest <<<"$spec"
+  [[ -d "$dir" ]] || fail "asset directory missing: $dir"
+  while IFS= read -r file; do
+    [[ -n "$file" ]] || continue
+    ASSETS+=("$file:$dest/$(basename "$file")")
+  done < <(/usr/bin/find "$dir" -maxdepth 1 -type f -name "$pattern" ! -name '._*' | LC_ALL=C sort)
+done
 
 # ---------------------------------------------------------------- preflight --
 
@@ -64,6 +85,7 @@ if command -v xmllint >/dev/null 2>&1; then
   for pair in "${ASSETS[@]}"; do
     src="${pair%%:*}"
     [[ -f "$src" ]] || fail "asset missing: $src"
+    [[ "$src" == *.svg ]] || continue
     xmllint --noout "$src" || fail "invalid SVG: $src"
   done
 else

@@ -2,120 +2,143 @@
 name: sqrdao-design
 description: >-
   The single source of truth for designing anything in the sqrDAO ecosystem: colors, typography,
-  components, layout, animations, and brand assets. Use this skill whenever building, styling, or
-  auditing any sqrDAO surface, even if the user does not say the word "design": websites, landing
-  pages, React/MUI components, HTML email, slide decks, pitch decks, event collateral, social
-  graphics, brand kits, or design audits. Triggers on any of these names: sqrDAO, sqrFUND, sqrVOICE,
-  sqrNODE, sqrBUIDL, sqrDES, YouAI, Da Nang Blockchain Hub, EMpower (Founders) Residency, Web3
-  Builders' Summit, W3BS, or LFBUIDL. Also use it when the user asks to make something "on-brand",
-  "match our style", apply the design system, run a design audit, or check that colors/typography/
-  components conform to sqrDAO standards.
+  components, layout, imagery, decks, social graphics, animations, and brand assets. Use this skill
+  whenever building, styling, or auditing any sqrDAO surface, even if the user does not say the word
+  "design": websites, landing pages, React/MUI components, HTML email, slide decks, pitch decks,
+  event collateral, social graphics, brand kits, or design audits. Triggers on any of these names:
+  sqrDAO, sqrFUND, sqrVOICE, sqrNODE, sqrBUIDL, sqrAI, sqrDeck, sqrDES, YouAI, Da Nang Blockchain
+  Hub, EMpower (Founders) Residency, Web3 Builders' Summit, W3BS, or LFBUIDL. Also use it when the
+  user asks to make something "on-brand", "match our style", apply the design system, run a design
+  audit, or check that colors/typography/components conform to sqrDAO standards.
 ---
 
 # sqrDAO Design System
 
-This skill encodes the canonical sqrDAO ecosystem design guidelines (the `sqrDES` repo). Use it as the single source of truth so every surface you produce is on-brand and internally consistent.
+This skill encodes the canonical sqrDAO design guidelines (the `sqrDES` repo). The core sqrDAO system (v2.0.0) follows the current website, sqrdao.com, and the 18-slide sqrDeck. Use it as the single source of truth so every surface is on-brand and consistent.
 
-Full canonical specs live in `references/`. This file gives you the philosophy, how to pick the right system, the common-case sqrDAO tokens inline, and how to apply them. Read the matching reference file whenever you need full detail or a sub-brand.
+Full specs live in `references/`. This file gives you how to pick the right system, the core tokens inline, and how to apply them. Read the matching reference file whenever you need detail or a sub-brand.
 
 ## Step 1: Pick the right design system
 
-The ecosystem has one core system plus four distinct sub-brand systems. Each has its own palette and typography. **Do not mix them.** Choose one and commit to it for the whole artifact.
+One core system plus four sub-brand systems, each with its own palette and type. **Do not mix them.** Choose one and commit to it for the whole artifact.
 
 | If the work is for... | Use system | Reference file | Identity in one line |
 |---|---|---|---|
-| sqrDAO, sqrFUND, sqrVOICE, sqrNODE, sqrBUIDL, or anything ecosystem-level (default) | **sqrDAO** | `references/sqrdao.md` | Dark-first, minimal chrome, single gold accent (`#FFC700`) |
-| YouAI product | **YouAI** | `references/youai.md` | "Precision Gold": the sqrDAO gold palette and Instrument Sans on YouAI's sharp geometry (≤8px radius) and all-caps IBM Plex Mono chrome |
+| sqrDAO, sqrFUND, sqrVOICE, sqrNODE, sqrBUIDL, sqrAI, or anything ecosystem-level (default) | **sqrDAO** | `references/sqrdao.md` | Monochrome and editorial: `#080808`, Inter, light monochrome buttons; colour only from sub-brand accents and real photos |
+| YouAI product | **YouAI** | `references/youai.md` | "Precision Gold": the sqrDAO v1 gold palette and Instrument Sans on YouAI's sharp geometry (≤8px radius) and all-caps IBM Plex Mono chrome. YouAI keeps this as its own system |
 | Da Nang Blockchain Hub | **Da Nang Hub** | `references/danang-hub.md` | Warm, builders-first; amber/gold (`#FFA406`), glassmorphism, dark + light peach themes |
 | EMpower Founders Residency | **EMpower** | `references/empower-residency.md` | Light-first; near-white canvas, single mint accent (`#aeffc8`), four-point sparkle motif |
 | Web3 Builders' Summit / W3BS / LFBUIDL | **Summit** | `references/summit.md` | Pure-black event brand; gold (`#FFB800`) CTAs, dog-ear clipped corners, Anton display |
-| Logos, sub-brand list, press/partner asset usage, do/don't | **Brand Kit** | `references/brand-kit.md` | Logo usage rules + sub-brand definitions |
+| Logos, sub-brand list, logo files, do/don't | **Brand Kit** | `references/brand-kit.md` | Logo files and usage rules |
 
-When in doubt, default to the **sqrDAO** core system. If the user names a sub-brand, use that sub-brand's system. If a request spans multiple brands (e.g. a partnership deck), use the core sqrDAO system as the host and only bring in a sub-brand's mark where that brand is represented.
+When in doubt, default to **sqrDAO**. If the user names a sub-brand with its own system, use that system. For work spanning several brands (a partnership deck), use sqrDAO as the host and bring in another brand only through its mark where it is represented.
 
-Always read the matching reference file before producing detailed work. The inline tokens below cover the core sqrDAO system only and are a fast path for small tasks; everything else (and all sub-brand work) requires the reference.
+Always read the matching reference before detailed work. The inline tokens below cover core sqrDAO only.
+
+## Reference order (core sqrDAO)
+
+1. The user's current instructions and supplied assets.
+2. Web UI: the live website, sqrdao.com. `references/sqrdao.md` records the values its stylesheet resolves to now; the stylesheet itself carries historical overrides, so do not copy declarations out of it.
+3. Decks and static compositions: sqrDeck. The 18 slides in both themes are in `assets/sqrdeck/` (`dark-01.webp` to `light-18.webp`, 16:9). Look at the theme that suits the deliverable.
+4. Logos: `assets/sqrdao/logos/` (see Logos below).
+
+If the website and the deck disagree, use the website for web UI and sqrDeck for presentation composition, then apply the user's latest direction.
 
 ## Core sqrDAO tokens (fast path)
 
-Design philosophy: **dark-first, minimal chrome, gold accent.** Near-black surfaces with a single gold accent to guide attention. Everything else recedes. Moderate rounding (technical but approachable). Flat at rest, elevation only on hover or for floating elements.
+Philosophy: **monochrome, editorial, specific.** Black, white and grey carry the identity. Large, tightly spaced headlines, smaller supporting text, ample empty space. Colour comes only from content that owns it.
 
-The system ships **two modes** sharing one gold accent. **Dark is canonical** (tokens below). **Light is a warm variant** for print, proposals, and light surfaces: warm off-white and taupe neutrals, never a cool white/gray inversion. Full light palette, dark-to-light token mapping, and the teal secondary accent are in `references/sqrdao.md` (v1.3.0).
+### Colours
 
-### Colors
-
-| Role | Hex | Usage |
+| Role | Dark (default) | Light (warm) |
 |---|---|---|
-| Background | `#0A0A0A` | Page background, navbar |
-| Surface (card) | `#1A1A1A` | Card backgrounds |
-| Surface alt | `#181818` | Section/alt backgrounds |
-| Border | `#222222` | Borders, dividers |
-| Primary text | `#FFFFFF` | Headings, primary content |
-| Secondary text | `#B3B3B3` | Body copy, captions (do not use white here) |
-| Accent / gold | `#FFC700` | Buttons, links, highlights, focus ring |
-| On accent | `#181818` | Ink sitting **on** a gold fill — same value in light mode |
-| Gold ink | `#FFC700` | Gold-coloured **text** on the page — becomes `#7A5E00` in light |
-| Accent hover | `#e6b800` | Hover on a gold fill — becomes `#E0B400` in light (`--color-accent-hover`) |
+| Background | `#080808` | `#FAF9F6` |
+| Alternate section | `#0A0A0A` | `#E4E0D6` |
+| Surface | `#222222` | `#EEEAE3` |
+| Line (decorative) | `#383838` | `#D5D0C6` |
+| Primary text (headlines, body) | `#D3D3D3` | `#181818` |
+| Strong text (current item, key figure) | `#FFFFFF` | `#111111` |
+| Secondary text | `#B3B3B3` | `#4D4D4D` |
+| Button fill / ink / hover | `#EEEEEC` / `#111111` / `#D3D3D1` | `#181818` / `#FFFFFF` / `#393939` |
+| Control border (outline button, link underline) | `#737373` | `#777777` |
+| Focus ring | `#FFFFFF` | `#181818` |
 
-Semantic colors use the 700 shade as canonical: info `#0066CC`, success `#009900`, warning `#999900`, error `#990000`. **These are fill values, not text values** (badge fills, status dots, alert borders, chart series). Do not repeat the old claim that 700 meets AA on `#0A0A0A`; it does not, and the reasoning was backwards, since darker shades lose contrast on a near-black canvas. Error 700 is 2.2:1 there and Info 700 is 3.6:1. For semantic **text in dark mode always use the 300 shade** (info `#66B7FF`, success `#66FF66`, warning `#FFFF66`, error `#FF6666`, all 6.9:1 or better); in light mode use 700 for info and error, 900 for success (`#006600`) and warning (`#666600`). Full ramps and the measured ratio table are in `references/sqrdao.md`.
+**BUIDL Stack accents**, the only accent colours in the core system: sqrNODE `#DA94FF` (nodes, staking, infrastructure), sqrBUIDL `#FFD800` (accelerator, BUIDL-athons, builder programs), sqrAI `#A4FB0E` (agents, AI tools, automation). Ink on them is `#111111` (`on-accent`); white text fails on all three. Use one only when that sub-brand is the story, with its official mark, in one or two purposeful areas (a CTA, key phrase, data point or background plane), on the unchanged monochrome base. For a comparison of all three, give each its own labelled area; never blend them into a gradient.
 
-**Light mode (warm) key tokens:** background `#FAF9F6`, card `#FFFFFF`, border/alt `#E4E0D6`, primary text `#181818`, secondary text `#5C574C` (warm taupe), accent hover `#E0B400`, accent tint `#FFEDAD`, chip fill `#FAF9F6` on a `#E4E0D6` border. The one rule that trips people up: gold `#FFC700` is ~1.5:1 on the light background, so in light mode it is **fill/decoration only**; all gold *text* (labels, links, table headers) uses darkened gold `#7A5E00`. The ink written *on* a gold fill is the exception and stays `#181818` in both modes: that is `on-accent`, a different token from `gold-ink`. Switching a page to light means moving card, tooltip and chip surfaces too, not just the palette.
+**Brand gold** `#FFC700` stays in the tokens for marks and sub-brands that carry it. It is **not** a UI accent: no gold buttons, links, labels or focus rings in core sqrDAO.
 
-**Secondary accent (teal):** `#3F7A6E` for non-text emphasis (flows, markers, second chart series, large text); `#2F665B` for small teal text; `#E9CF6A` is its warm gold tint pairing. Use sparingly, gold stays dominant (about 80/20). Never use teal for primary CTAs.
+Semantic colours: 700 shades are fills (info `#0066CC`, success `#009900`, warning `#999900`, error `#990000`), not text. Semantic text on dark is the 300 shade (`#66B7FF`, `#66FF66`, `#FFFF66`, `#FF6666`); on light it is 700 for info and error, 900 for success (`#006600`) and warning (`#666600`).
 
 ### Typography
 
-- **Primary (everything):** Instrument Sans. Weights 400 / 500 / 600 / 700. Load via `next/font/google` with `display: swap`.
-- **Labels (uppercase eyebrows, table headers, metadata):** IBM Plex Mono (fallback: ui-monospace stack), 0.85rem, weight 600, letter-spacing 0.1em, uppercase. Color `#FFC700` at 0.85 opacity in dark mode, `#7A5E00` in light mode.
-- **Code:** JetBrains Mono (code only; labels are IBM Plex Mono).
-- Section titles: weight 700, white. **700 is the ceiling** — Instrument Sans's weight axis is 400-700, so never specify 800 or 900 (the browser clamps or fakes it). Hero/display sizes scale up to 5–6.25rem. Full type scale in the reference.
+- **Inter for everything**, loaded as the variable font (400 to 700). JetBrains Mono for code only.
+- Display (hero): `clamp(56px, 7.5vw, 118px)`, 700, line-height 0.93, tracking -0.075em.
+- Section heading: `clamp(38px, 4.5vw, 68px)`, 600, line-height 1.05, tracking -0.04em.
+- Body 16px / 1.5, tracking -0.015em; lead 18px, max 72ch; nav 14px.
+- **Regular weight and sentence case by default.** Bold and all caps are deliberate choices for a specific piece of content or an existing mark, never automatic for headlines, social labels or buttons. The one standing exception is the website's short uppercase section eyebrow (Inter 14px, regular, 0.05em tracking, neutral colour).
+- Never ship Neue Haas Grotesk or SF Pro files (licensed fonts that appear in older material). Never replace the pixel-form sqrDAO mark with typed text.
 
-### Key components
+### Components
 
-- **Primary button:** gold `#FFC700` bg, `#181818` text (`on-accent`, both modes), radius 8px, weight 700, no text-transform, flat (no shadow at rest), hover bg `#e6b800` dark / `#E0B400` light (`--color-accent-hover`). Transition `all 0.2s ease-in-out`.
-- **Secondary button:** transparent bg, 1px `#FFC700` border, gold text (`gold-ink`: `#FFC700` dark, `#7A5E00` light — gold is 1.5:1 on the light background); on hover fill gold and switch text to `#181818` (`on-accent`, both modes).
-- **Card:** `#1A1A1A` bg, 1px `#222222` border (light mode: `#FFFFFF` on `#E4E0D6`), radius 16px, flat at rest. Hover: `translateY(-8px)` + gold-tinted shadow `0 2px 8px 0 rgba(255,199,0,0.10)` (+ optional gold border). Transition `transform 0.3s ease-in-out`.
-- **Focus (all interactive elements):** `outline: 2px solid #FFC700` dark / `#7A5E00` light (`--component-focus-outline`), `outline-offset: 2px`, on `:focus-visible`.
-- Spacing scale is 8px-based (xs 4 / sm 8 / md 16 / lg 24 / xl 32 / xxl 48). Container max width 1440px.
+- **Primary button:** monochrome fill (see table), radius **4px**, min height 48px, padding 12px 20px, Inter 16px **regular**, no text-transform, flat. Transition `background-color 160ms ease, color 160ms ease`.
+- **Outline button:** transparent, 1px `control-border`, inherits text colour, radius 4px.
+- **Text link:** inherits colour, 17px, 1px `control-border` underline; trailing `↗` moves `translate(3px, -3px)` on hover.
+- **Card:** square corners, flat, padding 22px; `#191919` on `#4A4A4A` border with `#E8E8E8` text in dark, `#F6F5F2` on `#AAAAAA` with `#161616` in light.
+- **Nav:** 14px, 0.65 opacity at rest; current item full opacity, strong text, a 6px `currentColor` square before it, and `aria-current`.
+- **Focus:** `2px solid` focus ring, 4px offset, on `:focus-visible`.
+- **Layout:** full-bleed editorial grid, gutter `clamp(20px, 5vw, 80px)`, sections 48px top padding. Pattern: small eyebrow near the top rule, large heading, readable intro, then imagery, lists or cards. Desktop first, stepping down at 1100, 900, 760 (main mobile switch) and 420px.
 
-For chips, tabs, tooltips, scrollbar, dividers, the full type scale, animations/keyframes, breakpoints, and WCAG ratios, read `references/sqrdao.md`.
+Full component, motion, contrast and migration detail is in `references/sqrdao.md`.
 
 ## Step 2: Apply the system
 
-Match the implementation to what the user is building.
+**Never transcribe a hex by hand.** `tokens/` holds the exact values for every system, generated from the canonical docs: `tokens/sqrdao.json`, `youai.json`, `summit.json`, `danang-hub.json`, `empower-residency.json`, plus `tokens/index.json` with each system's doc version. Copy values from the JSON. If a token you need is missing, it is not canonical yet: ask rather than invent.
 
-**Never transcribe a hex by hand.** `tokens/` in this skill holds the exact palette, type, spacing, breakpoint and component values for every system, generated straight from the canonical docs: `tokens/sqrdao.json`, `youai.json`, `summit.json`, `danang-hub.json`, `empower-residency.json`, plus `tokens/index.json` listing each system with the doc version it was built from. Read the JSON for the system you picked and copy values from it rather than from prose or from memory. If a token you need is missing from the JSON, that is the signal it is not canonical yet, so ask rather than invent one.
+**Web UI:** express tokens as CSS custom properties (the generated `tokens/sqrdao.css` has `:root` and a `[data-theme="light"]` block) and reference them. The current website is plain HTML/CSS. Older sqrDAO properties (for example the Next.js + MUI landing repo) still run v1.3: gold accent, Instrument Sans, 8px/16px radii. When working in one, ask whether to migrate it to v2 or keep it consistent with itself; do not mix the two on one page. Sub-brand stacks differ; check their reference.
 
-**Web UI (React / Next.js / MUI):** The core sqrDAO site uses Next.js app router + MUI v5 (no Tailwind). Prefer theme tokens over hard-coded values: put colors in the palette, type in the typography config, and component tweaks in MUI component overrides rather than inline `sx`. Use `theme.spacing(n)`, not arbitrary pixels. If you are scaffolding from scratch, mirror the file layout in `references/sqrdao.md` (theme entry, colors, palette, typography, components, globals.css). Sub-brands differ: YouAI is MUI v5 + a custom theme provider and shares the core palette and typeface (its divergences are geometry and chrome, not colour: ≤8px radius, mono UI labels, flat cards with no hover lift), Da Nang Hub and Summit are lighter stacks (Summit is vanilla HTML/CSS with custom properties). Check the reference for the chosen system.
+**HTML email:** same tokens, inlined (clients are inconsistent with custom properties).
 
-**Standalone HTML / email / single pages:** Express tokens as CSS custom properties at `:root`, then reference them. Keep the gold accent disciplined: it marks interactive and high-priority elements only, never large decorative fills. (Note: HTML email clients are inconsistent with custom properties; inline critical styles for email.)
+**Decks:** 16:9, dark `#080808` or light `#FAF9F6`, Inter. Match the amount of text, imagery and data to each slide's purpose; the deck sometimes splits headline and support copy across the canvas, so vary the composition. The small bottom-left credit and large bottom-right section cue appear in sqrDeck but are not mandatory. Compare against the `assets/sqrdeck/` slides at the intended size. When generating a `.pptx`, also consult the `pptx` skill for file mechanics.
 
-**Decks, slides, collateral, social graphics:** Carry the same palette, accent discipline, and type pairing. Dark canvas for sqrDAO/Summit, light canvas for EMpower, warm canvas for Da Nang Hub. Use the uppercase mono label as the eyebrow above titles. When generating a `.pptx`, also consult the `pptx` skill for file mechanics.
+**Social graphics:**
+- Treat each graphic as the strongest hero section of a landing page: one clear message, one deliberate focal point, room to breathe. Every visible element must carry the message or identify its source; remove repeated labels, filler metadata, automatic footers and ornaments.
+- With a person: align the portrait to the text grid; make the headline heavier when it is the focal point; keep name and role legible; anchor a plain black content card to the bottom edge with the portrait sharing its bottom baseline (name, role, body, CTA). A small solid white square before body copy is allowed when useful.
+- CTA: the website's plain light button with dark text. When a URL is the action, put it in a large light button with a clear arrow; use a plain underlined link only when that suits the composition better.
+- Dither: for static posts use `assets/sqrdao/bg-dither.png`, pixel edges intact, cropped to fit, at about 20% opacity behind a solid black content card, without a soft dark overlay. For motion, a short intentional sequence (headline, image, CTA or dither), plus a readable still frame.
 
-**Copy inside any artifact:** Never use em-dashes. Use commas, colons, parentheses, semicolons, or split sentences instead.
+**Imagery and copy, everywhere:**
+- Start from the real message, audience and assets. Use approved names, facts and copy. If something is missing, leave room for it or make a reusable template; never invent specifics.
+- Verified figures can be prominent, labelled with what they mean and when. Do not add counts, sequence numbers, folios or labels to fill space.
+- Real community, event and team photos at their source ratio. No stock or generated imagery, fake UI fragments, arbitrary gradients, glow, glass effects or decorative badges unless the source or the user asks.
+- Rules only where they separate distinct content or aid navigation.
+- Avoid repeated template structures across different pieces.
+- **Never use em-dashes** in copy. Use commas, colons, parentheses, semicolons, or split sentences.
 
-### Accent discipline (the one rule that defines the look)
-
-The gold accent is a spotlight, not a paint. Use it for primary buttons, links, active states, focus rings, the section-label eyebrow, and small highlights. Never use it as a large background fill or decorative wash. Everything non-interactive stays in the near-black + grey range so the accent always means "look here."
+**Motion:** only when it explains or navigates a real interaction. Animate `transform` and `opacity`; easing `cubic-bezier(0.16, 1, 0.3, 1)`. Honour `prefers-reduced-motion`.
 
 ### Logos and brand assets
 
-Do not invent, redraw, or recolor logos. Canonical marks for sqrDAO, sqrFUND, sqrVOICE, sqrNODE, sqrBUIDL, and the Summit live at the official brand kit (`sqrdao.com/brand-kit`) in SVG and PNG, dark and light variants. If one of those logo files is needed and not provided, point the user to the brand kit rather than fabricating one.
+Do not invent, redraw or recolour logos. The full sqrDAO brand kit ships inside this skill as SVG in `assets/sqrdao/logos/`: sqrDAO, sqrFUND, sqrAI, sqrVOICE, sqrNODE, sqrBUIDL and W3BS, named `<brand>-<layout>-<ink>.svg` (for example `sqrdao-hor-white.svg`, `w3bs-ver-color-black.svg`). **The colour in the name is the ink:** `*-black` goes on light backgrounds, `*-white` on dark backgrounds or photos. sqrNODE and sqrBUIDL exist only in white ink; on light material, place them on a dark panel. `assets/sqrdao/sqrdao-wordmark-white.svg` is the website's wide pixel wordmark. PNG versions are in the sqrDES repo and on sqrdao.com/brand-kit. The file list is in `references/brand-kit.md`.
 
-Two sub-brands ship canonical SVGs inside this skill (mirrored from the sqrDES repo); use these files directly instead of the brand kit or any redraw:
+Two sub-brands ship their own canonical SVGs here; use these files directly:
 
-- **Da Nang Blockchain Hub** (`assets/danang-hub/`): `Main_Dark.svg`, `Main_Light.svg`, `Mono_Dark.svg`, `Mono_Light.svg`. **The suffix names the ink, not the canvas** (the opposite of the sqrDAO brand-kit convention, so do not carry that one over): `*_Dark.svg` is near-black `#231F20` ink and goes on cream or white; `*_Light.svg` is cream `#FFF2DD` ink and goes on near-black or dark photography. Getting this backwards renders the mark invisible. Use `Main_*` unless single-tone reproduction is required, and never recolor a variant.
-- **EMpower Founders Residency** (`assets/empower-residency/`): `logo-a.svg` (full lockup, white fills + `#87FABB` sparkle, **dark surfaces only** — EMpower is light-first, but no black-wordmark export exists yet, so on the default `#f8f8f8` canvas either place the lockup on a `#1a1a1a` surface or leave the space rather than putting white on near-white) and `topo-lines.svg` (decorative topo background, uses `stroke="currentColor"` so set the color via CSS). These two are the only EMpower assets that exist. The square/horizontal Logo A and B variants, the solo `sparkle.svg`, and the stacked "logo C" lockup are all specified in the reference but **not exported** — never emit those paths. If one is needed, say it is pending rather than inventing it.
+- **Da Nang Blockchain Hub** (`assets/danang-hub/`): `Main_Dark.svg`, `Main_Light.svg`, `Mono_Dark.svg`, `Mono_Light.svg`. The suffix names the ink too: `*_Dark.svg` is near-black `#231F20` ink for cream or white backgrounds; `*_Light.svg` is cream `#FFF2DD` ink for near-black or dark photography. Use `Main_*` unless single-tone reproduction is required, and never recolour a variant.
+- **EMpower Founders Residency** (`assets/empower-residency/`): `logo-a.svg` (full lockup, white fills + `#87FABB` sparkle, **dark surfaces only**: EMpower is light-first, but no black-wordmark export exists yet, so on the default `#f8f8f8` canvas either place the lockup on a `#1a1a1a` surface or leave the space) and `topo-lines.svg` (decorative, `stroke="currentColor"`, set the colour via CSS). These are the only EMpower assets that exist. The square/horizontal Logo A and B variants, the solo `sparkle.svg` and the stacked "logo C" lockup are specified but **not exported**; never emit those paths. If one is needed, say it is pending.
 
-> **EMpower has two mints.** The logo lockups carry `#87FABB` (`--logo-mint`, straight from Figma); the UI accent is `#aeffc8` (`--accent`). Use `#87FABB` only inside the lockup and never recolor `logo-a.svg` to match the UI accent. Everything else (CTAs, gradients, highlights) uses `#aeffc8`.
+> **EMpower has two mints.** The logo carries `#87FABB` (`--logo-mint`); the UI accent is `#aeffc8` (`--accent`). Use `#87FABB` only inside the lockup and never recolour `logo-a.svg` to match the UI accent.
 
-Logo usage rules (clear space, no modification, no conflicting backgrounds) are in `references/brand-kit.md`.
+Logo usage rules (clear space, no modification, contrasting backgrounds) are in `references/brand-kit.md`.
+
+## Before delivery
+
+Compare the result against the relevant website page or sqrDeck slides at the intended size. Check logo integrity, typography, contrast, image ratios, text overlap, and mobile layout or slide legibility. Remove any element whose only purpose is to make an empty area look decorated.
 
 ## Step 3 (optional): Design audit mode
 
-When the user asks you to **audit, review, or check conformance** of an existing artifact against the design system (rather than build something new):
+When the user asks you to **audit, review, or check conformance** of an existing artifact (rather than build something new):
 
-1. Identify which system applies (Step 1) and read its reference file in full.
-2. Go through the artifact and compare against the canonical tokens: colors (exact hex), typography (families, weights, the uppercase mono label), component specs (radii, button/card styles, hover and focus states), spacing scale, accent discipline, and accessibility (focus ring, contrast, reduced-motion, semantic HTML).
+1. Identify which system applies (Step 1) and read its reference file in full. For core sqrDAO, note whether the artifact is a v1.3 property (gold accent, Instrument Sans) and say so rather than flagging every v1 value as a defect, unless the user wants it migrated.
+2. Compare the artifact against the canonical tokens: colours (exact hex), typography (family, weights, case), components (radii, button and card styles, hover and focus states), spacing, accent discipline, imagery rules, and accessibility (focus ring, contrast, reduced motion, semantic HTML).
 3. Report findings with **stable IDs** so they can be tracked across iterations and consumed by other agents. Default to a JSON report, each finding shaped like:
 
 ```json
@@ -124,32 +147,29 @@ When the user asks you to **audit, review, or check conformance** of an existing
   "severity": "high",
   "category": "color",
   "location": "hero CTA button",
-  "found": "#FFD740",
-  "expected": "#e6b800",
-  "rule": "Gold hover is #e6b800 in dark mode, #E0B400 in light; do not use alternate hover values.",
-  "fix": "Replace the hover background with #e6b800."
+  "found": "background #FFC700, text #181818",
+  "expected": "background #EEEEEC, text #111111 (dark theme)",
+  "rule": "Core sqrDAO v2 controls are monochrome; gold is not a UI accent.",
+  "fix": "Use --component-button-background and --component-button-color."
 }
 ```
 
-Keep IDs stable across runs (same issue keeps the same ID); add new ones for new findings. Use severities like `high` / `medium` / `low` and categories like `color`, `typography`, `component`, `spacing`, `accessibility`, `accent-discipline`. If the user prefers prose or a checklist, follow their lead, but keep the stable-ID discipline.
+Keep IDs stable across runs (same issue, same ID); add new ones for new findings. Use severities `high` / `medium` / `low` and categories like `color`, `typography`, `component`, `spacing`, `accent-discipline`, `imagery`, `accessibility`. If the user prefers prose or a checklist, follow their lead, but keep the stable IDs.
 
 ## Do's and don'ts (core sqrDAO)
 
 | Do | Don't |
 |---|---|
-| Use `#FFC700` for primary interactive elements only | Use gold for decorative backgrounds or large fills |
-| Read gold hover from `--color-accent-hover` (`#e6b800` dark, `#E0B400` light) | Mix hover values (no `#FFD740`), or reuse the dark hover in light mode |
-| Use secondary text `#B3B3B3` for body/captions | Use pure white for secondary text |
-| Read the focus ring from `--component-focus-outline` on `:focus-visible` | Strip focus outlines, or hard-code a gold ring that is 1.5:1 in light mode |
-| Use `theme.spacing(n)` / the 8px scale | Hard-code arbitrary pixel values |
-| Keep base states flat; elevate only on hover/float | Add shadows to resting cards and buttons |
-| Respect `prefers-reduced-motion` | Run animations unconditionally |
-| Use semantic HTML and ARIA on icon-only buttons | Nest clickable `<div>`s without roles |
-| Commit to one system per artifact | Mix sqrDAO with a sub-brand's palette/type |
-| In light mode, use warm neutrals (`#FAF9F6`, `#5C574C`) | Invert dark mode to cool white/gray for light mode |
-| In light mode, use `#7A5E00` (`gold-ink`) for gold text and labels | Use `#FFC700` for text on light backgrounds (fails contrast) |
-| Use `on-accent` on a gold fill and `gold-ink` for gold text | Use one "accent text" colour for both and break one mode |
-| Re-point card/tooltip/chip surfaces when you go light | Leave `#1A1A1A` cards on a `#FAF9F6` page |
-| Keep gold dominant; use teal `#3F7A6E` sparingly | Give teal equal weight to gold or use it for primary CTAs |
+| Keep surfaces monochrome; let content bring colour | Use gold, teal or any accent as decoration |
+| Set headlines and body in `#D3D3D3` on dark | Set everything in pure white |
+| Use monochrome buttons with a 4px radius and regular weight | Bring back gold buttons, 8px/16px rounding or bold button labels |
+| Use a BUIDL accent only where that sub-brand is the story, with `#111111` ink | Put white text on `#DA94FF`, `#FFD800` or `#A4FB0E`, or blend the three |
+| Use the official logo file from `assets/sqrdao/logos/` | Draw pixel clusters, faux marks or square patterns as a stand-in |
+| Default to regular weight and sentence case | Make headlines, labels or buttons bold or all caps by habit |
+| Use real photos at their source ratio | Use stock or generated imagery, glow, glass or arbitrary gradients |
+| Read values from `tokens/` | Hand-copy hexes, or copy declarations from the website's stylesheet |
+| Move surfaces, lines, cards and controls together when going light | Swap only the text colour |
+| Keep a visible focus ring and respect `prefers-reduced-motion` | Strip focus outlines or run loops unconditionally |
+| Commit to one system per artifact | Mix sqrDAO v2 with a sub-brand's palette, or with v1.3 gold |
 
-The full do/don't tables (per system) are in each reference file. When you need anything beyond the fast path above, read the relevant `references/*.md` before producing the work.
+The full do/don't tables (per system) are in each reference file.
