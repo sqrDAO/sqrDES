@@ -27,8 +27,20 @@ colors:
   # The brand-kit gold. Kept for the marks and sub-brands that carry it; it is
   # not the core UI accent any more (see Retired in v2.0.0).
   brand-gold: "#FFC700"
+  # Colour of the official sqrFUND and W3BS colour marks. Recorded so material
+  # placed next to a mark can match it; neither is a UI accent.
+  mark-sqrfund: "#4400FF"
+  mark-w3bs-gold: "#FFC800"
   black: "#000000"
   white: "#FFFFFF"
+  # DEPRECATED v1.3 names, kept as aliases so sites importing this file keep
+  # rendering while they migrate. Removed in v3.0.0. Do not use in new work.
+  notes: "accent, accent-hover, gold-ink, border and surface-alt are deprecated v1.3 aliases, removed in v3.0.0. See Retired in v2.0.0."
+  accent: "#FFC700"
+  accent-hover: "#e6b800"
+  gold-ink: "#FFC700"
+  border: "var(--color-line)"
+  surface-alt: "var(--color-section-alt)"
   # Semantic fills are the 700 shades; semantic text uses another shade per theme.
   semantic-info: "#0066CC"
   semantic-success: "#009900"
@@ -58,6 +70,16 @@ colors-light:
   control-hover: "#393939"
   control-border: "#777777"
   focus-ring: "#181818"
+  # DEPRECATED v1.3 light values for the aliases above.
+  accent-hover: "#E0B400"
+  gold-ink: "#7A5E00"
+  accent-tint: "#FFEDAD"
+# DEPRECATED: the v1.3 teal secondary accent, kept as an alias until v3.0.0.
+secondary-accent:
+  notes: "Deprecated in v2.0.0, removed in v3.0.0. Use a BUIDL accent where a story owns one, otherwise stay neutral."
+  main: "#3F7A6E"
+  dark: "#2F665B"
+  tint: "#E9CF6A"
 typography:
   display:
     fontFamily: "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif"
@@ -88,28 +110,35 @@ typography:
     fontWeight: 400
     fontSize: "18px"
     lineHeight: 1.5
+    letterSpacing: "-0.015em"
     maxWidth: "72ch"
   label:
     fontFamily: "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif"
     fontWeight: 400
     fontSize: "14px"
+    lineHeight: 1.5
     letterSpacing: "0.05em"
     textTransform: "uppercase"
   nav:
     fontFamily: "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif"
     fontWeight: 400
     fontSize: "14px"
+    lineHeight: 1.5
     letterSpacing: "-0.025em"
   mono:
     fontFamily: "'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace"
     fontWeight: 400
     fontSize: "0.875rem"
 spacing:
-  base: "4px"
+  # Same names and values as v1.3, so nothing that imports them shifts. The
+  # website's two in-between steps get their own names.
+  base: "8px"
   xs: "4px"
   sm: "8px"
-  md: "12px"
-  lg: "20px"
+  gap: "12px"
+  md: "16px"
+  control-x: "20px"
+  lg: "24px"
   xl: "32px"
   xxl: "48px"
   gutter: "clamp(20px, 5vw, 80px)"
@@ -207,7 +236,7 @@ v1.x described the previous website: Instrument Sans, IBM Plex Mono labels, and 
 
 ## Colors
 
-Read every value from [`tokens/sqrdao.css`](tokens/sqrdao.css) or `tokens/sqrdao.json`, not from this page. The tables explain roles.
+Read every value from [`tokens/sqrdao.css`](tokens/sqrdao.css) or `tokens/sqrdao.json`, not from this page. The tables explain roles. (The token files also carry deprecated v1.3 names; see [Retired in v2.0.0](#retired-in-v200).)
 
 ### Dark (default)
 
@@ -265,7 +294,16 @@ Rules:
 
 ### Brand gold
 
-`brand-gold` `#FFC700` is the gold recorded in the brand kit. It stays in the token set because marks and sub-brands still carry it (the Summit has its own gold, `#FFB800`, in [summit/DESIGN.md](summit/DESIGN.md)). It is **not** a UI accent in v2: buttons, links, focus rings and labels are monochrome.
+`brand-gold` `#FFC700` is the gold recorded on the brand-kit page as the original website's accent. It is **not** a UI accent in v2: buttons, links, focus rings and labels are monochrome.
+
+Two marks carry their own colour, recorded so that material placed next to them can match:
+
+| Mark | Token | Value |
+|------|-------|-------|
+| sqrFUND logos | `mark-sqrfund` | `#4400FF` |
+| W3BS colour logos | `mark-w3bs-gold` | `#FFC800` |
+
+The W3BS mark's gold (`#FFC800`) is not the Summit system's UI gold (`#FFB800`, [summit/DESIGN.md](summit/DESIGN.md)) or `brand-gold`. Next to the mark, use `mark-w3bs-gold`; inside Summit material, follow the Summit system. Neither mark colour is an accent for general sqrDAO material.
 
 ### Semantic colours
 
@@ -354,7 +392,7 @@ Rules:
 
 **Section pattern**: a small eyebrow near the top rule, a large heading, a readable intro, then imagery, lists or cards. At narrow widths, stack split compositions in reading order and keep headings and copy clear of moving imagery.
 
-**Spacing scale** (`spacing.*`): 4, 8, 12, 20, 32, 48px. 12px is the standard gap between controls.
+**Spacing scale** (`spacing.*`): `xs` 4, `sm` 8, `md` 16, `lg` 24, `xl` 32, `xxl` 48px, unchanged from v1.3. The website adds two steps with their own names: `gap` 12px (the standard gap between controls) and `control-x` 20px (horizontal button padding).
 
 ---
 
@@ -466,6 +504,10 @@ body { background: var(--color-background); color: var(--color-text-primary); fo
 
 ### Retired in v2.0.0
 
+**Deprecated aliases.** So that sites importing `tokens/sqrdao.css` keep rendering while they migrate, these v1.3 names are still emitted, with their v1.3 values, and are removed in v3.0.0: `--color-accent`, `--color-accent-hover`, `--color-gold-ink`, `--color-accent-tint` (light), `--secondary-accent-*`, and `--color-border` / `--color-surface-alt` (now aliases of `--color-line` / `--color-section-alt`). The spacing scale keeps its v1.3 names and values. Do not use any of these in new work.
+
+Two kept names **change value** in v2, by design: `--color-background` (`#0A0A0A` to `#080808`) and `--color-text-primary` (`#FFFFFF` to `#D3D3D3`), plus `--color-surface` and `--color-on-accent` below. A v1.3 page that imports the tokens will pick these up. For a page that must not change at all, pin to the `v1.3.0` tag.
+
 | v1.3 token or rule | v2.0 replacement |
 |--------------------|------------------|
 | `--color-background` `#0A0A0A` | `#080808` (`#0A0A0A` survives as `--color-section-alt`) |
@@ -473,17 +515,17 @@ body { background: var(--color-background); color: var(--color-text-primary); fo
 | `--color-border` `#222222` | `--color-line` `#383838` (decorative) and `--color-control-border` `#737373` (UI) |
 | `--color-text-primary` `#FFFFFF` | `#D3D3D3`; white is `--color-text-strong` |
 | `--color-accent` `#FFC700` (buttons, links, highlights) | Monochrome controls: `--color-control-fill` / `--color-control-ink`; gold kept as `--color-brand-gold` for marks only |
-| `--color-accent-hover`, `--color-gold-ink`, `--color-accent-tint` | Removed. Use `--component-button-hover-background` and the text colours |
+| `--color-accent-hover`, `--color-gold-ink`, `--color-accent-tint` | Deprecated aliases until v3.0.0. Use `--component-button-hover-background` and the text colours |
 | `--color-on-accent` `#181818` (ink on gold) | `#111111`, ink on any BUIDL accent fill |
-| `--secondary-accent-*` (teal) | Removed. Use a BUIDL accent when a story owns one, otherwise stay neutral |
+| `--secondary-accent-*` (teal) | Deprecated alias until v3.0.0. Use a BUIDL accent when a story owns one, otherwise stay neutral |
 | Instrument Sans | Inter |
 | IBM Plex Mono uppercase gold labels | Inter 14px regular eyebrow, `0.05em` tracking, neutral colour |
 | Card radius 16px, gold hover lift and accent stripe | Square cards, flat, no hover lift |
 | Button radius 8px, weight 700, gold fill | Radius 4px, weight 400, monochrome fill |
 | `focus` `2px solid #FFC700` | `2px solid #FFFFFF` dark / `#181818` light, offset 4px |
-| MUI breakpoints (600/900/1200/1536 minimums) | Website max-width steps 420/760/900/1100 |
+| MUI breakpoints (600/900/1200/1536 minimums) | Website max-width steps 420/760/900/1100 (`--breakpoint-xs` to `-xl` are gone) |
 
-Sites still on v1.3 keep working with their own copies; migrate them surface by surface. The v1.3 document is in git history (tag the commit before this change if you need a stable link).
+Sites still on v1.3 keep working with their own copies; migrate them surface by surface. The v1.3 document and tokens are tagged `v1.3.0`.
 
 ---
 

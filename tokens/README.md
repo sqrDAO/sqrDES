@@ -46,9 +46,12 @@ components (`--component-button-*`, `--component-button-outline-*`, `--component
 `--component-card-*`, `--component-focus-*`).
 
 sqrDAO v2.0.0 retired the gold UI tokens (`--color-accent`, `--color-accent-hover`,
-`--color-gold-ink`, `--color-accent-tint`) and the teal `--secondary-accent-*`. The full
-old-to-new table is in [DESIGN.md](../DESIGN.md#retired-in-v200). `--color-on-accent` kept its
-role (ink on a bright accent fill) and is now `#111111`.
+`--color-gold-ink`, `--color-accent-tint`) and the teal `--secondary-accent-*`. They are still
+emitted with their v1.3 values as **deprecated aliases**, so a page importing this file keeps
+rendering while it migrates; they are removed in v3.0.0. `--color-background`,
+`--color-text-primary`, `--color-surface` and `--color-on-accent` keep their names but change
+value. The full table is in [DESIGN.md](../DESIGN.md#retired-in-v200); pin to the `v1.3.0` tag if
+a page must not change at all.
 
 For JS/TS consumers, import the JSON directly.
 
@@ -59,7 +62,7 @@ CSS custom properties are namespaced by the frontmatter section they come from:
 | Frontmatter | Prefix | Example |
 |-------------|--------|---------|
 | `colors` / `colors-light` | `--color-` | `--color-background` |
-| `secondary-accent` | `--secondary-accent-` | `--secondary-accent-main` |
+| `secondary-accent` | `--secondary-accent-` | `--secondary-accent-main` (sqrDAO: deprecated, removed in v3.0.0) |
 | `spacing` | `--spacing-` | `--spacing-md` |
 | `breakpoints` | `--breakpoint-` | `--breakpoint-mobile` |
 | `typography` | `--font-` | `--font-label-letter-spacing` |

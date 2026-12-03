@@ -65,7 +65,7 @@ Philosophy: **monochrome, editorial, specific.** Black, white and grey carry the
 
 **BUIDL Stack accents**, the only accent colours in the core system: sqrNODE `#DA94FF` (nodes, staking, infrastructure), sqrBUIDL `#FFD800` (accelerator, BUIDL-athons, builder programs), sqrAI `#A4FB0E` (agents, AI tools, automation). Ink on them is `#111111` (`on-accent`); white text fails on all three. Use one only when that sub-brand is the story, with its official mark, in one or two purposeful areas (a CTA, key phrase, data point or background plane), on the unchanged monochrome base. For a comparison of all three, give each its own labelled area; never blend them into a gradient.
 
-**Brand gold** `#FFC700` stays in the tokens for marks and sub-brands that carry it. It is **not** a UI accent: no gold buttons, links, labels or focus rings in core sqrDAO.
+**Brand gold** `#FFC700` stays in the tokens as a record of the original website's accent. It is **not** a UI accent: no gold buttons, links, labels or focus rings in core sqrDAO. Two marks carry their own colour: sqrFUND `#4400FF` and the W3BS colour logo `#FFC800` (`mark-*` tokens); match them next to the mark, never use them as accents.
 
 Semantic colours: 700 shades are fills (info `#0066CC`, success `#009900`, warning `#999900`, error `#990000`), not text. Semantic text on dark is the 300 shade (`#66B7FF`, `#66FF66`, `#FFFF66`, `#FF6666`); on light it is 700 for info and error, 900 for success (`#006600`) and warning (`#666600`).
 
@@ -92,9 +92,9 @@ Full component, motion, contrast and migration detail is in `references/sqrdao.m
 
 ## Step 2: Apply the system
 
-**Never transcribe a hex by hand.** `tokens/` holds the exact values for every system, generated from the canonical docs: `tokens/sqrdao.json`, `youai.json`, `summit.json`, `danang-hub.json`, `empower-residency.json`, plus `tokens/index.json` with each system's doc version. Copy values from the JSON. If a token you need is missing, it is not canonical yet: ask rather than invent.
+**Never transcribe a hex by hand.** `tokens/` holds the exact values for every system, generated from the canonical docs: `tokens/sqrdao.json`, `youai.json`, `summit.json`, `danang-hub.json`, `empower-residency.json` (each with a matching `.css` of custom properties), plus `tokens/index.json` with each system's doc version. Copy values from these files. If a token you need is missing, it is not canonical yet: ask rather than invent.
 
-**Web UI:** express tokens as CSS custom properties (the generated `tokens/sqrdao.css` has `:root` and a `[data-theme="light"]` block) and reference them. The current website is plain HTML/CSS. Older sqrDAO properties (for example the Next.js + MUI landing repo) still run v1.3: gold accent, Instrument Sans, 8px/16px radii. When working in one, ask whether to migrate it to v2 or keep it consistent with itself; do not mix the two on one page. Sub-brand stacks differ; check their reference.
+**Web UI:** express tokens as CSS custom properties and reference them. `tokens/sqrdao.css` in this skill is the generated stylesheet, with `:root` and a `[data-theme="light"]` block; copy or import it rather than rebuilding it from the JSON. It still carries deprecated v1.3 names (`--color-accent`, `--color-gold-ink`, `--secondary-accent-*`, and others) for sites mid-migration; never use them in new work. The current website is plain HTML/CSS. Older sqrDAO properties (for example the Next.js + MUI landing repo) still run v1.3: gold accent, Instrument Sans, 8px/16px radii. When working in one, ask whether to migrate it to v2 or keep it consistent with itself; do not mix the two on one page. Sub-brand stacks differ; check their reference.
 
 **HTML email:** same tokens, inlined (clients are inconsistent with custom properties).
 

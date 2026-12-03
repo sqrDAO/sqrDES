@@ -56,12 +56,12 @@ Sub-brand systems with their own marks (Da Nang Blockchain Hub, EMpower Founders
 | Brand | Description | Accent |
 |-------|-------------|--------|
 | **sqrDAO** | The community at the core of the ecosystem. | none (monochrome) |
-| **sqrFUND** | Community-driven investment fund backing the next generation of Web3 builders. | none |
-| **sqrVOICE** | The media and content arm amplifying the sqrDAO community's voice. | its own purple in its marks |
+| **sqrFUND** | Community-driven investment fund backing the next generation of Web3 builders. | `#4400FF`, in its marks |
+| **sqrVOICE** | The media and content arm amplifying the sqrDAO community's voice. | none (its marks are monochrome) |
 | **sqrAI** | The AI layer: agents, AI tools and automation. | `#A4FB0E` |
 | **sqrNODE** | Decentralised infrastructure and validator operations powering the network. | `#DA94FF` |
 | **sqrBUIDL** | Builder programs and incubation for builders in the ecosystem. | `#FFD800` |
-| **Web3 Builders' Summit** | Flagship summit for Web3 builders shaping the decentralised future from Vietnam. | Summit gold, see [summit/DESIGN.md](summit/DESIGN.md) |
+| **Web3 Builders' Summit** | Flagship summit for Web3 builders shaping the decentralised future from Vietnam. | `#FFC800` in the colour marks; Summit UI gold `#FFB800` in [summit/DESIGN.md](summit/DESIGN.md) |
 
 The sqrNODE, sqrBUIDL and sqrAI accents are the website's BUIDL Stack colours. Use them only where that sub-brand is the story, with `#111111` ink; do not carry one sub-brand's colour onto unrelated sqrDAO material. Full rules in [DESIGN.md](DESIGN.md#accents-the-buidl-stack).
 
@@ -97,7 +97,17 @@ The core identity is black, white and grey. Two themes, both monochrome.
 
 ### Brand gold
 
-`#FFC700` is the gold recorded on the brand-kit page. It belongs to marks and sub-brands that carry it; it is no longer the accent for buttons, links or labels.
+`#FFC700` is the gold recorded on the brand-kit page as the original website's accent. It is no longer the accent for buttons, links or labels.
+
+### Mark colours
+
+| Mark | Colour |
+|------|--------|
+| sqrFUND logos | `#4400FF` |
+| W3BS colour logos | `#FFC800` (not the same as `#FFC700` or the Summit UI gold `#FFB800`) |
+| sqrAI, sqrNODE, sqrBUIDL logos | their BUIDL accents: `#A4FB0E`, `#DA94FF`, `#FFD800` |
+
+Match these exactly when placing material next to a mark; never recolour the mark itself.
 
 ---
 

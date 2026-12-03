@@ -114,7 +114,7 @@ for pair in "${ASSETS[@]}"; do
 done
 
 echo "==> copying tokens"
-cp tokens/*.json "$BUILD/tokens/"
+cp tokens/*.json tokens/*.css "$BUILD/tokens/"
 
 # The filesystem this repo lives on writes AppleDouble siblings; never ship them.
 /usr/bin/find "$BUILD" \( -name '._*' -o -name '.DS_Store' \) -delete 2>/dev/null || true
