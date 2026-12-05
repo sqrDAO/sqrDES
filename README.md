@@ -36,7 +36,7 @@ Moving from v1.3 (gold accent, Instrument Sans)? See [Retired in v2.0.0](DESIGN.
 | [DESIGN.md](DESIGN.md) | sqrDAO full design reference: colors, typography, layout, components, imagery, decks, social, motion |
 | [youai/DESIGN.md](youai/DESIGN.md) | YouAI "Precision Gold" design system: the sqrDAO v1 gold palette and Instrument Sans on YouAI's sharp geometry and mono chrome (YouAI keeps these as its own system) |
 | [danang-hub/DESIGN.md](danang-hub/DESIGN.md) | Da Nang Blockchain Hub design system |
-| [empower-residency/DESIGN.md](empower-residency/DESIGN.md) | Empower Residency design system — 3‑week, fully funded founder residency in Da Nang (May 4–29, 2026) with mentorship, investor demo day, and content production |
+| [empower-residency/DESIGN.md](empower-residency/DESIGN.md) | EMpower Residency design system: fully funded founder residency in Da Nang with mentorship, investor demo day, and content production |
 | [summit/DESIGN.md](summit/DESIGN.md) | Web3 Builders' Summit (LFBUIDL) design system |
 
 ---
@@ -87,7 +87,7 @@ without it).
 ## Claude skill
 
 [`skill/SKILL.md`](skill/SKILL.md) is the source for the `sqrdao-design` Claude skill. The
-built bundle at `dist/sqrdao-design.skill` packages it with all six reference docs, the
+built bundle at `dist/sqrdao-design.skill` packages it with all the reference docs, the
 in-repo brand assets (sqrDAO brand-kit logos, sqrDeck slides, sub-brand marks), and the
 generated tokens. `dist/` is gitignored; build it when you need
 to install or share the skill.
@@ -97,3 +97,9 @@ to install or share the skill.
 ## Sub-brands
 
 sqrDAO, sqrFUND, sqrAI, sqrVOICE, sqrNODE, sqrBUIDL, Web3 Builders' Summit: logos in [`assets/sqrdao/logos/`](assets/sqrdao/logos/), mirrored from [sqrdao.com/brand-kit](https://www.sqrdao.com/brand-kit). See [BRAND-KIT.md](BRAND-KIT.md).
+
+---
+
+## License
+
+MIT, see [LICENSE](./LICENSE). The MIT license covers the code and documentation; the sqrDAO name and logos are trademarks and are not licensed for reuse.
