@@ -69,8 +69,9 @@ from them.
 | `tools/build_skill.sh` | Build `dist/sqrdao-design.skill` from the docs, assets and tokens |
 | `tools/build_skill.sh --check` | Fail if the built bundle no longer matches the repo |
 
-Run both `--check` commands in CI. They are what stop the skill bundle and the tokens from
-drifting away from the docs, which has happened before.
+There is no CI in this repo: run both `--check` commands before you open a pull request. They
+are what stop the skill bundle and the tokens from drifting away from the docs, which has
+happened before.
 
 **After editing any `DESIGN.md`, regenerate both** and commit the results:
 

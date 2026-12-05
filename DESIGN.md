@@ -355,7 +355,7 @@ Re-check any change to these values before shipping it.
 **Inter** for everything: headlines, body, labels, navigation and controls. Load the variable font (weights 400 to 700) so 600 renders as a real weight; the website ships only static 400 and 700 files, so its 600 headings fall back to bold. Inter is free under the SIL Open Font License; use `@fontsource-variable/inter`, Google Fonts, or self-host. **JetBrains Mono** is for code only.
 
 Two other faces appear in the sources and are not part of the system:
-- **Neue Haas Grotesk** (Commercial Type) was used for an earlier website pass and for one social example. It is a paid, licensed font: do not commit, bundle or redistribute its files. Use it only where sqrDAO holds a licence that covers the use, and fall back to Inter.
+- **Neue Haas Grotesk** (Commercial Type) was used for an earlier website pass and for one social example. It is a paid, licensed font that sqrDAO does not license: do not use it, and do not commit, bundle or redistribute its files. Inter replaces it (decided 2026-12-03).
 - **SF Pro** is recorded on the brand-kit page as the original website's typeface. It is Apple's, licensed for Apple platforms only; do not ship it on the web.
 
 Never replace the pixel-form sqrDAO mark with typed text in any face.
