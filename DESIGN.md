@@ -294,7 +294,7 @@ Rules:
 
 ### Brand gold
 
-`brand-gold` `#FFC700` is the gold recorded on the brand-kit page as the original website's accent. It is **not** a UI accent in v2: buttons, links, focus rings and labels are monochrome.
+`brand-gold` `#FFC700` was the original website's accent; the token keeps it as a record, and the brand-kit page no longer lists it. It is **not** a UI accent in v2: buttons, links, focus rings and labels are monochrome.
 
 Two marks carry their own colour, recorded so that material placed next to them can match:
 
@@ -356,7 +356,7 @@ Re-check any change to these values before shipping it.
 
 Two other faces appear in the sources and are not part of the system:
 - **Neue Haas Grotesk** (Commercial Type) was used for an earlier website pass and for one social example. It is a paid, licensed font that sqrDAO does not license: do not use it, and do not commit, bundle or redistribute its files. Inter replaces it (decided 2026-12-03).
-- **SF Pro** is recorded on the brand-kit page as the original website's typeface. It is Apple's, licensed for Apple platforms only; do not ship it on the web.
+- **SF Pro** was the original website's typeface. It is Apple's, licensed for Apple platforms only; do not ship it on the web.
 
 Never replace the pixel-form sqrDAO mark with typed text in any face.
 

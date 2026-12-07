@@ -97,7 +97,7 @@ The core identity is black, white and grey. Two themes, both monochrome.
 
 ### Brand gold
 
-`#FFC700` is the gold recorded on the brand-kit page as the original website's accent. It is no longer the accent for buttons, links or labels.
+`#FFC700` was the original website's accent. It is no longer used for buttons, links or labels, and the brand-kit page no longer lists it.
 
 ### Mark colours
 
@@ -118,7 +118,7 @@ Match these exactly when placing material next to a mark; never recolour the mar
 | **Everything** | Inter | Variable, weights 400 to 700. Regular weight and sentence case by default |
 | **Code** | JetBrains Mono | Code only |
 
-The brand-kit page also records **SF Pro** (the original website's face) and an earlier pass used **Neue Haas Grotesk**. Both are licensed fonts that sqrDAO does not redistribute; use Inter.
+The original website used **SF Pro** and an earlier pass used **Neue Haas Grotesk**. Both are licensed fonts that sqrDAO does not redistribute; use Inter.
 
 ---
 
