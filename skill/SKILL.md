@@ -118,7 +118,7 @@ Full component, motion, contrast and migration detail is in `references/sqrdao.m
 
 ### Logos and brand assets
 
-Do not invent, redraw or recolour logos. The full sqrDAO brand kit ships inside this skill as SVG in `assets/sqrdao/logos/`: sqrDAO, sqrFUND, sqrAI, sqrVOICE, sqrNODE, sqrBUIDL and W3BS, named `<brand>-<layout>-<ink>.svg` (for example `sqrdao-hor-white.svg`, `w3bs-ver-color-black.svg`). **The colour in the name is the ink:** `*-black` goes on light backgrounds, `*-white` on dark backgrounds or photos. sqrNODE and sqrBUIDL exist only in white ink; on light material, place them on a dark panel. `assets/sqrdao/sqrdao-wordmark-white.svg` is the website's wide pixel wordmark. PNG versions are in the sqrDES repo and on sqrdao.com/brand-kit. The file list is in `references/brand-kit.md`.
+Do not invent, redraw or recolour logos. The full sqrDAO brand kit ships inside this skill as SVG in `assets/sqrdao/logos/`: sqrDAO, sqrFUND, sqrAI, sqrVOICE, sqrNODE, sqrBUIDL and W3BS, named `<brand>-<layout>-<ink>.svg` (for example `sqrdao-hor-white.svg`, `w3bs-ver-color-black.svg`). **The colour in the name is the ink:** `*-black` goes on light backgrounds, `*-white` on dark backgrounds or photos. sqrBUIDL exists only in white ink; on light material, place it on a dark panel. `assets/sqrdao/sqrdao-wordmark-white.svg` is the website's wide pixel wordmark. PNG versions are in the sqrDES repo and on sqrdao.com/brand-kit. The file list is in `references/brand-kit.md`.
 
 Two sub-brands ship their own canonical SVGs here; use these files directly:
 
