@@ -34,11 +34,11 @@ File names follow the brand-kit labels: `<brand>-<layout>-<ink>.<svg|png>`.
 | **sqrFUND** | `sqrfund-hor-black`, `sqrfund-hor-white` | `sqrfund-ver-black`, `sqrfund-ver-white` |
 | **sqrAI** | `sqr-ai-hor-black`, `sqr-ai-hor-white` | `sqr-ai-ver-white` (SVG only) |
 | **sqrVOICE** | `sqrvoice-black`, `sqrvoice-white` (single layout) | |
-| **sqrNODE** | `sqrnode-hor-white` | `sqrnode-ver-white` |
+| **sqrNODE** | `sqrnode-hor-black`, `sqrnode-hor-white` | `sqrnode-ver-black`, `sqrnode-ver-white` |
 | **sqrBUIDL** | `sqrbuidl-hor-white` | `sqrbuidl-ver-white` |
 | **Web3 Builders' Summit** | `w3bs-hor-black`, `w3bs-hor-white`, `w3bs-hor-color-black`, `w3bs-hor-color-white` | `w3bs-ver-black`, `w3bs-ver-white`, `w3bs-ver-color-black`, `w3bs-ver-color-white` |
 
-Each is available as `.svg` and `.png`, except `sqr-ai-ver-white`, which is SVG only. sqrNODE and sqrBUIDL have white-ink files only: on a light background, put them on a dark panel rather than recolouring them.
+Each is available as `.svg` and `.png`, except `sqr-ai-ver-white`, which is SVG only. sqrBUIDL has white-ink files only: on a light background, put it on a dark panel rather than recolouring it.
 
 Also in [`assets/sqrdao/`](assets/sqrdao/):
 
