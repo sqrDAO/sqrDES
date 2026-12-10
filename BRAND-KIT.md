@@ -2,7 +2,7 @@
 
 Canonical brand assets and usage rules for the sqrDAO ecosystem. Use these assets in press coverage, partnership materials, event collateral, and community content.
 
-**Official page:** [sqrdao.com/brand-kit](https://www.sqrdao.com/brand-kit). Every file it offers is mirrored in this repo under [`assets/sqrdao/logos/`](assets/sqrdao/logos/).
+**Official page:** [sqrdao.com/brand-kit](https://www.sqrdao.com/brand-kit). Every file it offers is mirrored in this repo under [`assets/sqrdao/logos/`](assets/sqrdao/logos/). The sqrHQ and sqrMEDIA marks were drawn in sqrDES first (see [Logo files](#logo-files)).
 
 ---
 
@@ -36,9 +36,13 @@ File names follow the brand-kit labels: `<brand>-<layout>-<ink>.<svg|png>`.
 | **sqrVOICE** | `sqrvoice-black`, `sqrvoice-white` (single layout) | |
 | **sqrNODE** | `sqrnode-hor-black`, `sqrnode-hor-white` | `sqrnode-ver-black`, `sqrnode-ver-white` |
 | **sqrBUIDL** | `sqrbuidl-hor-black`, `sqrbuidl-hor-white` | `sqrbuidl-ver-black`, `sqrbuidl-ver-white` |
+| **sqrHQ** | `sqrhq-hor-black`, `sqrhq-hor-white` | `sqrhq-ver-black`, `sqrhq-ver-white` |
+| **sqrMEDIA** | `sqrmedia-hor-black`, `sqrmedia-hor-white` | `sqrmedia-ver-black`, `sqrmedia-ver-white` |
 | **Web3 Builders' Summit** | `w3bs-hor-black`, `w3bs-hor-white`, `w3bs-hor-color-black`, `w3bs-hor-color-white` | `w3bs-ver-black`, `w3bs-ver-white`, `w3bs-ver-color-black`, `w3bs-ver-color-white` |
 
 Each is available as `.svg` and `.png`. In the `*-black` files of sqrAI, sqrNODE and sqrBUIDL only the black part changes; the accent letters keep their color, as on the official kit. The sqrBUIDL yellow and sqrAI green are faint on a light background (about 1.3:1), so prefer the `*-white` file on a dark panel where the accent must read.
+
+**sqrHQ and sqrMEDIA were drawn in sqrDES (approved 2026-12-10) and then added to sqrdao.com/brand-kit.** They use the kit's own pixel letters (`sqr`, and E, D, i, Q from sqrNODE, sqrBUIDL and the `sqr` mark) plus H, M and A drawn on the same grid. Both are monochrome: the product name is in the same ink as `sqr`, like the sqrDAO mark.
 
 Also in [`assets/sqrdao/`](assets/sqrdao/):
 
@@ -61,6 +65,8 @@ Sub-brand systems with their own marks (Da Nang Blockchain Hub, EMpower Founders
 | **sqrAI** | The AI layer: agents, AI tools and automation. | `#A4FB0E` |
 | **sqrNODE** | Decentralised infrastructure and validator operations powering the network. | `#DA94FF` |
 | **sqrBUIDL** | Builder programs and incubation for builders in the ecosystem. | `#FFD800` |
+| **sqrHQ** | Private membership hub: member activity and tiers. | none (monochrome mark) |
+| **sqrMEDIA** | Searchable, AI-tagged index of sqrDAO photos and videos. | none (monochrome mark) |
 | **Web3 Builders' Summit** | Flagship summit for Web3 builders shaping the decentralised future from Vietnam. | `#FFC800` in the colour marks; Summit UI gold `#FFB800` in [summit/DESIGN.md](summit/DESIGN.md) |
 
 The sqrNODE, sqrBUIDL and sqrAI accents are the website's BUIDL Stack colours. Use them only where that sub-brand is the story, with `#111111` ink; do not carry one sub-brand's colour onto unrelated sqrDAO material. Full rules in [DESIGN.md](DESIGN.md#accents-the-buidl-stack).
