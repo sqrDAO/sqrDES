@@ -32,13 +32,13 @@ File names follow the brand-kit labels: `<brand>-<layout>-<ink>.<svg|png>`.
 |-------|------------|----------|
 | **sqrDAO** | `sqrdao-hor-black`, `sqrdao-hor-white` | `sqrdao-ver-black`, `sqrdao-ver-white` |
 | **sqrFUND** | `sqrfund-hor-black`, `sqrfund-hor-white` | `sqrfund-ver-black`, `sqrfund-ver-white` |
-| **sqrAI** | `sqr-ai-hor-black`, `sqr-ai-hor-white` | `sqr-ai-ver-white` (SVG only) |
+| **sqrAI** | `sqr-ai-hor-black`, `sqr-ai-hor-white` | `sqr-ai-ver-black`, `sqr-ai-ver-white` |
 | **sqrVOICE** | `sqrvoice-black`, `sqrvoice-white` (single layout) | |
 | **sqrNODE** | `sqrnode-hor-black`, `sqrnode-hor-white` | `sqrnode-ver-black`, `sqrnode-ver-white` |
-| **sqrBUIDL** | `sqrbuidl-hor-white` | `sqrbuidl-ver-white` |
+| **sqrBUIDL** | `sqrbuidl-hor-black`, `sqrbuidl-hor-white` | `sqrbuidl-ver-black`, `sqrbuidl-ver-white` |
 | **Web3 Builders' Summit** | `w3bs-hor-black`, `w3bs-hor-white`, `w3bs-hor-color-black`, `w3bs-hor-color-white` | `w3bs-ver-black`, `w3bs-ver-white`, `w3bs-ver-color-black`, `w3bs-ver-color-white` |
 
-Each is available as `.svg` and `.png`, except `sqr-ai-ver-white`, which is SVG only. sqrBUIDL has white-ink files only: on a light background, put it on a dark panel rather than recolouring it.
+Each is available as `.svg` and `.png`. In the `*-black` files of sqrAI, sqrNODE and sqrBUIDL only the black part changes; the accent letters keep their color, as on the official kit. The sqrBUIDL yellow and sqrAI green are faint on a light background (about 1.3:1), so prefer the `*-white` file on a dark panel where the accent must read.
 
 Also in [`assets/sqrdao/`](assets/sqrdao/):
 
