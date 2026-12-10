@@ -2,7 +2,7 @@
 
 Canonical brand assets and usage rules for the sqrDAO ecosystem. Use these assets in press coverage, partnership materials, event collateral, and community content.
 
-**Official page:** [sqrdao.com/brand-kit](https://www.sqrdao.com/brand-kit). Every file it offers is mirrored in this repo under [`assets/sqrdao/logos/`](assets/sqrdao/logos/). The sqrHQ and sqrMEDIA marks were drawn in sqrDES first (see [Logo files](#logo-files)).
+**Official page:** [sqrdao.com/brand-kit](https://www.sqrdao.com/brand-kit). Every file it offers is mirrored in this repo under [`assets/sqrdao/logos/`](assets/sqrdao/logos/). The sqrHQ and sqrMEDIA marks live only here: they are internal products and are not on the public page (see [Logo files](#logo-files)).
 
 ---
 
@@ -42,7 +42,7 @@ File names follow the brand-kit labels: `<brand>-<layout>-<ink>.<svg|png>`.
 
 Each is available as `.svg` and `.png`. In the `*-black` files of sqrAI, sqrNODE and sqrBUIDL only the black part changes; the accent letters keep their color, as on the official kit. The sqrBUIDL yellow and sqrAI green are faint on a light background (about 1.3:1), so prefer the `*-white` file on a dark panel where the accent must read.
 
-**sqrHQ and sqrMEDIA were drawn in sqrDES (approved 2026-12-10) and then added to sqrdao.com/brand-kit.** They use the kit's own pixel letters (`sqr`, and E, D, i, Q from sqrNODE, sqrBUIDL and the `sqr` mark) plus H, M and A drawn on the same grid. Both are monochrome: the product name is in the same ink as `sqr`, like the sqrDAO mark.
+**sqrHQ and sqrMEDIA were drawn in sqrDES (approved 2026-12-10) and are internal: use them in those products, never on sqrdao.com/brand-kit or other public brand pages.** They use the kit's own pixel letters (`sqr`, and E, D, i, Q from sqrNODE, sqrBUIDL and the `sqr` mark) plus H, M and A drawn on the same grid. Both are monochrome: the product name is in the same ink as `sqr`, like the sqrDAO mark.
 
 Also in [`assets/sqrdao/`](assets/sqrdao/):
 

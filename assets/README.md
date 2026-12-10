@@ -4,7 +4,7 @@
 
 Every logo on [sqrdao.com/brand-kit](https://www.sqrdao.com/brand-kit) is mirrored in `assets/sqrdao/logos/`, as SVG and PNG: sqrDAO, sqrFUND, sqrAI, sqrVOICE, sqrNODE, sqrBUIDL and Web3 Builders' Summit. Names follow `<brand>-<layout>-<ink>`; **the colour in the name is the ink**, so `*-black` goes on light backgrounds and `*-white` on dark. The full list and usage rules are in [BRAND-KIT.md](../BRAND-KIT.md).
 
-The same folder also holds `sqrhq-*` and `sqrmedia-*` (horizontal and vertical, black and white ink, SVG and PNG). These two were drawn in sqrDES (approved 2026-12-10) and then added to the brand-kit page; see [BRAND-KIT.md](../BRAND-KIT.md#logo-files).
+The same folder also holds `sqrhq-*` and `sqrmedia-*` (horizontal and vertical, black and white ink, SVG and PNG). These two were drawn in sqrDES (approved 2026-12-10) for internal products and are not on the public brand-kit page; see [BRAND-KIT.md](../BRAND-KIT.md#logo-files).
 
 `assets/sqrdao/` also holds `sqrdao-wordmark-white.svg` (the website's wide pixel wordmark) and `bg-dither.png` (the dither background for social posts).
 
