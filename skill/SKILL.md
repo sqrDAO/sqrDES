@@ -14,7 +14,7 @@ description: >-
 
 # sqrDAO Design System
 
-This skill encodes the canonical sqrDAO design guidelines (the `sqrDES` repo). The core sqrDAO system (v2.0.0) follows the current website, sqrdao.com, and the 18-slide sqrDeck. Use it as the single source of truth so every surface is on-brand and consistent.
+This skill encodes the canonical sqrDAO design guidelines (the `sqrDES` repo). The core sqrDAO system (v2.1.0) follows the current website, sqrdao.com, and the 18-slide sqrDeck. Use it as the single source of truth so every surface is on-brand and consistent.
 
 Full specs live in `references/`. This file gives you how to pick the right system, the core tokens inline, and how to apply them. Read the matching reference file whenever you need detail or a sub-brand.
 
@@ -84,6 +84,7 @@ Semantic colours: 700 shades are fills (info `#0066CC`, success `#009900`, warni
 - **Outline button:** transparent, 1px `control-border`, inherits text colour, radius 4px.
 - **Text link:** inherits colour, 17px, 1px `control-border` underline; trailing `↗` moves `translate(3px, -3px)` on hover.
 - **Card:** square corners, flat, padding 22px; `#191919` on `#4A4A4A` border with `#E8E8E8` text in dark, `#F6F5F2` on `#AAAAAA` with `#161616` in light.
+- **Select:** square, 1px `control-border` on `background` with `text-primary` text, hover border `text-secondary`. Native arrow off (`appearance: none`), replaced by a 12×6px `currentColor` chevron of 1.5px strokes drawn with two gradients, 14px from the right border, `padding-right: 36px`. Set the fill with `background-color`, never the `background` shorthand (it drops the chevron).
 - **Nav:** 14px, 0.65 opacity at rest; current item full opacity, strong text, a 6px `currentColor` square before it, and `aria-current`.
 - **Focus:** `2px solid` focus ring, 4px offset, on `:focus-visible`.
 - **Layout:** full-bleed editorial grid, gutter `clamp(20px, 5vw, 80px)`, sections 48px top padding. Pattern: small eyebrow near the top rule, large heading, readable intro, then imagery, lists or cards. Desktop first, stepping down at 1100, 900, 760 (main mobile switch) and 420px.
