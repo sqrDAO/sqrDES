@@ -6,7 +6,7 @@
     "warning": "Generated from DESIGN.md frontmatter. Do not edit by hand."
   },
   "design-system": "sqrDAO",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "colors": {
     "background": "#080808",
     "section-alt": "#0A0A0A",
@@ -181,6 +181,17 @@
       "color": "#E8E8E8",
       "border": "1px solid #4A4A4A"
     },
+    "select": {
+      "radius": "0px",
+      "background": "#080808",
+      "color": "#D3D3D3",
+      "border": "1px solid #737373",
+      "hoverBorderColor": "#B3B3B3",
+      "paddingRight": "36px",
+      "chevronSize": "12px 6px",
+      "chevronStroke": "1.5px",
+      "chevronInset": "14px"
+    },
     "focus": {
       "outline": "2px solid #FFFFFF",
       "outlineOffset": "4px"
@@ -212,6 +223,12 @@
       "background": "#F6F5F2",
       "color": "#161616",
       "border": "1px solid #AAAAAA"
+    },
+    "select": {
+      "background": "#FAF9F6",
+      "color": "#181818",
+      "border": "1px solid #777777",
+      "hoverBorderColor": "#4D4D4D"
     },
     "focus": {
       "outline": "2px solid #181818"

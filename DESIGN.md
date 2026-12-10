@@ -1,6 +1,6 @@
 ---
 design-system: "sqrDAO"
-version: "2.0.0"
+version: "2.1.0"
 colors:
   # Dark is the default theme of sqrdao.com and sqrDeck. Values are the ones the
   # live website resolves to after its latest overrides (December 2026).
@@ -177,6 +177,16 @@ components:
     background: "#191919"
     color: "#E8E8E8"
     border: "1px solid #4A4A4A"
+  select:
+    radius: "0px"
+    background: "#080808"
+    color: "#D3D3D3"
+    border: "1px solid #737373"
+    hoverBorderColor: "#B3B3B3"
+    paddingRight: "36px"
+    chevronSize: "12px 6px"
+    chevronStroke: "1.5px"
+    chevronInset: "14px"
   focus:
     outline: "2px solid #FFFFFF"
     outlineOffset: "4px"
@@ -204,6 +214,11 @@ components-light:
     background: "#F6F5F2"
     color: "#161616"
     border: "1px solid #AAAAAA"
+  select:
+    background: "#FAF9F6"
+    color: "#181818"
+    border: "1px solid #777777"
+    hoverBorderColor: "#4D4D4D"
   focus:
     outline: "2px solid #181818"
 ---
@@ -433,6 +448,37 @@ Square corners, no resting shadow. News cards scroll horizontally with scroll sn
 
 14px Inter, regular weight, at 0.65 opacity at rest and full opacity on hover. The current item is `text-strong` at full opacity with a 6px square in `currentColor` before the label, and `aria-current` set. On mobile the nav collapses behind a "Menu" outline button.
 
+### Select
+
+| Property | Dark | Light |
+|----------|------|-------|
+| Background | `#080808` (`background`) | `#FAF9F6` |
+| Text | `#D3D3D3` (`text-primary`) | `#181818` |
+| Border | 1px solid `#737373` (`control-border`) | 1px solid `#777777` |
+| Hover | border to `#B3B3B3` (`text-secondary`) | border to `#4D4D4D` |
+| Radius | 0 | 0 |
+| Arrow | 12×6px chevron, 1.5px strokes, `currentColor`, 14px from the right border | same |
+
+Square, like cards and the inputs in sqrHQ and sqrMEDIA (sqrdao.com has no form controls to follow). The native OS arrow is heavy and sits against the border, so turn it off and draw the chevron from two gradients in `currentColor`; it follows the theme and works in every engine. Focus as in [Focus](#focus).
+
+```css
+select {
+  appearance: none;
+  padding-right: 36px;
+  cursor: pointer;
+  background-color: var(--component-select-background);
+  background-image:
+    linear-gradient(45deg, transparent calc(50% - .75px), currentColor calc(50% - .75px) calc(50% + .75px), transparent calc(50% + .75px)),
+    linear-gradient(-45deg, transparent calc(50% - .75px), currentColor calc(50% - .75px) calc(50% + .75px), transparent calc(50% + .75px));
+  background-size: 6px 6px;
+  background-position: right 20px center, right 14px center;
+  background-repeat: no-repeat;
+}
+select option { background-color: var(--color-background); color: var(--color-text-primary); }
+```
+
+Set the fill with `background-color`: the `background` shorthand resets `background-image` and drops the chevron. `appearance: base-select` (Chrome 135+, Safari 27, not Firefox) can later style the open list too, but it is optional; the rule above is the baseline.
+
 ### Focus
 
 `outline: 2px solid var(--color-focus-ring)` with a 4px offset on `:focus-visible`: white on dark, `#181818` on light. Never remove it.
@@ -491,7 +537,7 @@ Add motion only when it helps explain or navigate a real interaction. Animate `t
 
 ## Tokens
 
-`tokens/sqrdao.css` carries every value on this page as custom properties, with a `[data-theme="light"]` block that re-points everything theme-dependent (colours, button, outline, link, card and focus). Import it rather than transcribing hexes. See [`tokens/README.md`](tokens/README.md).
+`tokens/sqrdao.css` carries every value on this page as custom properties, with a `[data-theme="light"]` block that re-points everything theme-dependent (colours, button, outline, link, card, select and focus). Import it rather than transcribing hexes. See [`tokens/README.md`](tokens/README.md).
 
 ```css
 @import "tokens/sqrdao.css";
