@@ -34,7 +34,7 @@ Moving from v1.3 (gold accent, Instrument Sans)? See [Retired in v2.0.0](DESIGN.
 |----------|-------------|
 | [BRAND-KIT.md](BRAND-KIT.md) | Brand assets, logo usage, sub-brands, Do/Don't guidelines |
 | [DESIGN.md](DESIGN.md) | sqrDAO full design reference: colors, typography, layout, components, imagery, decks, social, motion |
-| [youai/DESIGN.md](youai/DESIGN.md) | YouAI "Precision Gold" design system: the sqrDAO v1 gold palette and Instrument Sans on YouAI's sharp geometry and mono chrome (YouAI keeps these as its own system) |
+| [youai/DESIGN.md](youai/DESIGN.md) | YouAI on sqrDAO v2: no palette or tokens of its own, only how its product UI applies the sqrDAO system (copied from YouAI's `frontend/DESIGN.md`, which is the source of truth) |
 | [danang-hub/DESIGN.md](danang-hub/DESIGN.md) | Da Nang Blockchain Hub design system |
 | [empower-residency/DESIGN.md](empower-residency/DESIGN.md) | EMpower Residency design system: fully funded founder residency in Da Nang with mentorship, investor demo day, and content production |
 | [summit/DESIGN.md](summit/DESIGN.md) | Web3 Builders' Summit (LFBUIDL) design system |

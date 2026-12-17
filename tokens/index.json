@@ -13,14 +13,6 @@
       "css": "tokens/sqrdao.css"
     },
     {
-      "slug": "youai",
-      "name": "YouAI",
-      "version": "2.0.0",
-      "source": "youai/DESIGN.md",
-      "json": "tokens/youai.json",
-      "css": "tokens/youai.css"
-    },
-    {
       "slug": "summit",
       "name": "Web3 Builders' Summit",
       "version": "1.2.0",

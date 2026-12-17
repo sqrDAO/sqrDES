@@ -14,7 +14,6 @@ python3 tools/build_tokens.py --check    # fail if it is stale (use in CI)
 | System | Source | JSON | CSS |
 |--------|--------|------|-----|
 | sqrDAO | `DESIGN.md` | `sqrdao.json` | `sqrdao.css` |
-| YouAI | `youai/DESIGN.md` | `youai.json` | `youai.css` |
 | Web3 Builders' Summit | `summit/DESIGN.md` | `summit.json` | `summit.css` |
 | Da Nang Blockchain Hub | `danang-hub/DESIGN.md` | `danang-hub.json` | `danang-hub.css` |
 | EMpower Founders Residency | `empower-residency/DESIGN.md` | `empower-residency.json` | `empower-residency.css` |
