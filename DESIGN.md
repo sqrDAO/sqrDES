@@ -225,7 +225,7 @@ components-light:
 
 # sqrDAO Design Reference
 
-Central design guideline for the sqrDAO ecosystem: the current website (sqrdao.com) and the 18-slide sqrDeck, written down so every surface can be built from one source. For logos and their usage rules, see [BRAND-KIT.md](BRAND-KIT.md). The sub-brands (YouAI, Da Nang Blockchain Hub, EMpower Founders Residency, Web3 Builders' Summit) have their own systems; see the [README](README.md).
+Central design guideline for the sqrDAO ecosystem: the current website (sqrdao.com) and the 18-slide sqrDeck, written down so every surface can be built from one source. For logos and their usage rules, see [BRAND-KIT.md](BRAND-KIT.md). YouAI follows this system; its product-UI notes are in [youai/DESIGN.md](youai/DESIGN.md). The other sub-brands (Da Nang Blockchain Hub, EMpower Founders Residency, Web3 Builders' Summit) have their own systems; see the [README](README.md).
 
 ---
 

@@ -36,7 +36,6 @@ TOKENS_DIR = ROOT / "tokens"
 # slug -> path of the DESIGN.md that owns it
 SYSTEMS = {
     "sqrdao": "DESIGN.md",
-    "youai": "youai/DESIGN.md",
     "summit": "summit/DESIGN.md",
     "danang-hub": "danang-hub/DESIGN.md",
     "empower-residency": "empower-residency/DESIGN.md",

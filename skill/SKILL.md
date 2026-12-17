@@ -20,12 +20,12 @@ Full specs live in `references/`. This file gives you how to pick the right syst
 
 ## Step 1: Pick the right design system
 
-One core system plus four sub-brand systems, each with its own palette and type. **Do not mix them.** Choose one and commit to it for the whole artifact.
+One core system plus three sub-brand systems, each with its own palette and type. **Do not mix them.** Choose one and commit to it for the whole artifact.
 
 | If the work is for... | Use system | Reference file | Identity in one line |
 |---|---|---|---|
 | sqrDAO, sqrFUND, sqrVOICE, sqrNODE, sqrBUIDL, sqrAI, or anything ecosystem-level (default) | **sqrDAO** | `references/sqrdao.md` | Monochrome and editorial: `#080808`, Inter, light monochrome buttons; colour only from sub-brand accents and real photos |
-| YouAI product | **YouAI** | `references/youai.md` | "Precision Gold": the sqrDAO v1 gold palette and Instrument Sans on YouAI's sharp geometry (≤8px radius) and all-caps IBM Plex Mono chrome. YouAI keeps this as its own system |
+| YouAI product | **sqrDAO** | `references/sqrdao.md`, then `references/youai.md` | sqrDAO v2 with no tokens of its own; `youai.md` adds the product-UI rules (button sizes, chips, tabs, dialogs, sqrAI `#A4FB0E` as a rare fill) |
 | Da Nang Blockchain Hub | **Da Nang Hub** | `references/danang-hub.md` | Warm, builders-first; amber/gold (`#FFA406`), glassmorphism, dark + light peach themes |
 | EMpower Founders Residency | **EMpower** | `references/empower-residency.md` | Light-first; near-white canvas, single mint accent (`#aeffc8`), four-point sparkle motif |
 | Web3 Builders' Summit / W3BS / LFBUIDL | **Summit** | `references/summit.md` | Pure-black event brand; gold (`#FFB800`) CTAs, dog-ear clipped corners, Anton display |
@@ -93,7 +93,7 @@ Full component, motion, contrast and migration detail is in `references/sqrdao.m
 
 ## Step 2: Apply the system
 
-**Never transcribe a hex by hand.** `tokens/` holds the exact values for every system, generated from the canonical docs: `tokens/sqrdao.json`, `youai.json`, `summit.json`, `danang-hub.json`, `empower-residency.json` (each with a matching `.css` of custom properties), plus `tokens/index.json` with each system's doc version. Copy values from these files. If a token you need is missing, it is not canonical yet: ask rather than invent.
+**Never transcribe a hex by hand.** `tokens/` holds the exact values for every system, generated from the canonical docs: `tokens/sqrdao.json`, `summit.json`, `danang-hub.json`, `empower-residency.json` (each with a matching `.css` of custom properties), plus `tokens/index.json` with each system's doc version. Copy values from these files. If a token you need is missing, it is not canonical yet: ask rather than invent.
 
 **Web UI:** express tokens as CSS custom properties and reference them. `tokens/sqrdao.css` in this skill is the generated stylesheet, with `:root` and a `[data-theme="light"]` block; copy or import it rather than rebuilding it from the JSON. It still carries deprecated v1.3 names (`--color-accent`, `--color-gold-ink`, `--secondary-accent-*`, and others) for sites mid-migration; never use them in new work. The current website is plain HTML/CSS. Older sqrDAO properties (for example the Next.js + MUI landing repo) still run v1.3: gold accent, Instrument Sans, 8px/16px radii. When working in one, ask whether to migrate it to v2 or keep it consistent with itself; do not mix the two on one page. Sub-brand stacks differ; check their reference.
 
