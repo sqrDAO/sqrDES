@@ -6,7 +6,7 @@
     "warning": "Generated from DESIGN.md frontmatter. Do not edit by hand."
   },
   "design-system": "sqrDAO",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "colors": {
     "background": "#080808",
     "section-alt": "#0A0A0A",
@@ -19,6 +19,7 @@
     "control-fill": "#EEEEEC",
     "control-ink": "#111111",
     "control-hover": "#D3D3D1",
+    "control-hover-bg": "#303030",
     "control-border": "#737373",
     "focus-ring": "#FFFFFF",
     "accent-sqrnode": "#DA94FF",
@@ -61,6 +62,7 @@
     "control-fill": "#181818",
     "control-ink": "#FFFFFF",
     "control-hover": "#393939",
+    "control-hover-bg": "#E4E0D6",
     "control-border": "#777777",
     "focus-ring": "#181818",
     "accent-hover": "#E0B400",
@@ -192,9 +194,30 @@
       "chevronStroke": "1.5px",
       "chevronInset": "14px"
     },
+    "control": {
+      "heightCompact": "32px",
+      "height": "40px",
+      "heightLarge": "48px",
+      "fontSizeCompact": "13px",
+      "fontSize": "14px",
+      "fontSizeLarge": "16px",
+      "minFontSize": "12px",
+      "hoverBackground": "var(--color-control-hover-bg)"
+    },
+    "chip": {
+      "height": "24px",
+      "fontSize": "12px",
+      "radius": "0px"
+    },
+    "dialog": {
+      "radius": "0px",
+      "padding": "24px",
+      "scrim": "rgba(0, 0, 0, 0.6)"
+    },
     "focus": {
       "outline": "2px solid #FFFFFF",
-      "outlineOffset": "4px"
+      "outlineOffset": "4px",
+      "insetOffset": "-2px"
     },
     "nav": {
       "restOpacity": 0.65,

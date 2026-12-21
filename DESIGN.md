@@ -1,6 +1,6 @@
 ---
 design-system: "sqrDAO"
-version: "2.1.0"
+version: "2.2.0"
 colors:
   # Dark is the default theme of sqrdao.com and sqrDeck. Values are the ones the
   # live website resolves to after its latest overrides (December 2026).
@@ -16,6 +16,8 @@ colors:
   control-fill: "#EEEEEC"
   control-ink: "#111111"
   control-hover: "#D3D3D1"
+  # Hover and selected fill for transparent controls in product UI (see Product UI).
+  control-hover-bg: "#303030"
   control-border: "#737373"
   focus-ring: "#FFFFFF"
   # BUIDL Stack accents. Sub-brand colours, not UI chrome: see Accents.
@@ -68,6 +70,7 @@ colors-light:
   control-fill: "#181818"
   control-ink: "#FFFFFF"
   control-hover: "#393939"
+  control-hover-bg: "#E4E0D6"
   control-border: "#777777"
   focus-ring: "#181818"
   # DEPRECATED v1.3 light values for the aliases above.
@@ -187,9 +190,28 @@ components:
     chevronSize: "12px 6px"
     chevronStroke: "1.5px"
     chevronInset: "14px"
+  # Product UI (signed-in apps). The website's own button stays under `button`.
+  control:
+    heightCompact: "32px"
+    height: "40px"
+    heightLarge: "48px"
+    fontSizeCompact: "13px"
+    fontSize: "14px"
+    fontSizeLarge: "16px"
+    minFontSize: "12px"
+    hoverBackground: "var(--color-control-hover-bg)"
+  chip:
+    height: "24px"
+    fontSize: "12px"
+    radius: "0px"
+  dialog:
+    radius: "0px"
+    padding: "24px"
+    scrim: "rgba(0, 0, 0, 0.6)"
   focus:
     outline: "2px solid #FFFFFF"
     outlineOffset: "4px"
+    insetOffset: "-2px"
   nav:
     restOpacity: 0.65
     currentMarkerSize: "6px"
@@ -268,6 +290,7 @@ Read every value from [`tokens/sqrdao.css`](tokens/sqrdao.css) or `tokens/sqrdao
 | Control fill | `control-fill` | `#EEEEEC` | Primary button fill |
 | Control ink | `control-ink` | `#111111` | Text on a control fill |
 | Control hover | `control-hover` | `#D3D3D1` | Primary button hover |
+| Control hover fill | `control-hover-bg` | `#303030` | Hover and selected fill on transparent controls in product UI ([Product UI](#product-ui)) |
 | Control border | `control-border` | `#737373` | Outline buttons, text-link underline, input borders |
 | Focus ring | `focus-ring` | `#FFFFFF` | `:focus-visible` outline |
 
@@ -286,6 +309,7 @@ Read every value from [`tokens/sqrdao.css`](tokens/sqrdao.css) or `tokens/sqrdao
 | Strong text | `text-strong` | `#111111` |
 | Secondary text | `text-secondary` | `#4D4D4D` |
 | Control fill / ink / hover | `control-*` | `#181818` / `#FFFFFF` / `#393939` |
+| Control hover fill | `control-hover-bg` | `#E4E0D6` |
 | Control border | `control-border` | `#777777` |
 | Focus ring | `focus-ring` | `#181818` |
 
@@ -357,6 +381,10 @@ The text shades are tokens: `semantic-*-text-dark` and `semantic-*-text-light`.
 | `#4D4D4D` on `#FAF9F6` / `#E4E0D6` | 8.0:1 / 6.4:1 | AAA / AA |
 | `#FFFFFF` on `#181818` (light button) | 17.8:1 | AAA |
 | `#777777` on `#FAF9F6` (control border) | 4.3:1 | Meets 3:1 for UI components |
+| `#D3D3D3` / `#FFFFFF` / `#B3B3B3` on `#303030` (hover fill) | 8.8 / 13.2 / 6.3:1 | AAA / AAA / AA |
+| `#181818` / `#4D4D4D` on `#E4E0D6` (light hover fill) | 13.5 / 6.4:1 | AAA / AA |
+| `#737373` on `#303030` (control border on the hover fill) | 2.8:1 | Below 3:1: the border turns `text-strong` on hover |
+| `#303030` on `#080808` / `#222222` (fill against its ground) | 1.5 / 1.2:1 | A hint, not a signal: pair it with strong text |
 | `#111111` on `#DA94FF` / `#FFD800` / `#A4FB0E` | 8.7 / 13.6 / 14.7:1 | AAA |
 
 Re-check any change to these values before shipping it.
@@ -426,7 +454,7 @@ Rules:
 | Height / padding | 48px min / 12px 20px | same | same |
 | Type | 16px, weight 400, no text-transform | same | same |
 
-Flat, no shadow. The website's plain light button with dark text is the only button style a social post needs: when a URL is the action, put it in a large light button with a clear arrow. A button must point to a real action, never be an ornament.
+Flat, no shadow. The website's plain light button with dark text is the only button style a social post needs: when a URL is the action, put it in a large light button with a clear arrow. A button must point to a real action, never be an ornament. Inside a signed-in app the 48px button is the `large` step of three: see [Product UI](#product-ui).
 
 ### Text link
 
@@ -489,6 +517,43 @@ The homepage hero pairs the "BUIDL Web3 from Vietnam" headline and body with a l
 
 ---
 
+## Product UI
+
+sqrdao.com is a marketing site, so everything above is written for one large button and a few controls. A signed-in app (YouAI, sqrHQ, sqrMEDIA) is dense: toolbars, tables, filters, drawers. This section is the shared rulebook for those apps; where it differs from [Components](#components), the app follows this section and the website follows Components.
+
+### Control sizes
+
+| Step | Height | Text | Use |
+|------|--------|------|-----|
+| Compact | 32px | 13px | Toolbars, table rows, filters (`control.heightCompact`) |
+| Default | 40px | 14px | Forms, dialogs, most buttons (`control.height`) |
+| Large | 48px | 16px | Landing and sign-in calls to action; the website button (`control.heightLarge`) |
+
+The three heights apply to buttons, inputs, selects and tabs, so controls in one row line up. Set them as `min-height` so wrapped text can grow the control. Chips are 24px.
+
+- **Square and flat.** Inputs, selects, chips, tabs, menus, dialogs and drawers have no radius. Buttons keep the 4px radius from Components. No shadow, glow, blur or gradient on any of them; planes are separated by a 1px border.
+- **12px is the floor.** No text in a product UI is smaller, including chips, captions and table heads (`control.minFontSize`).
+- **Sentence case** for buttons, tabs and chips. Uppercase stays the short label role from [Typography](#typography).
+
+### Hover and selected fills
+
+`control-hover-bg` is `#303030` in dark and `#E4E0D6` in light. It is the one fill for **hover and selected** on **transparent** controls: outline and inline buttons, tabs, menu items, list and table rows, toggle chips. The primary button does not use it; it keeps `control-hover`.
+
+- **Text and border move too.** On the fill, text goes to `text-strong`, and a `control-border` goes to `text-strong`: `#737373` on `#303030` is 2.8:1, under the 3:1 a UI component needs.
+- **Selected is more than a fill.** A selected row you are also hovering looks the same as a hover, so selected carries a second signal beside the fill: strong text and `aria-pressed`, `aria-selected` or `aria-current`; tabs add the 2px indicator, selectable cards a checked control or label.
+- **Put it on `background` or a card.** `#303030` is 1.2:1 against `surface`, and in light `#E4E0D6` is the `section-alt` colour and 1.1:1 against `surface`. On those planes the fill disappears, so rely on strong text and the border change there.
+
+### Chips, tabs, dialogs, focus
+
+| Component | Rule |
+|-----------|------|
+| Chip | Square, 24px, 12px text. Default: `surface` fill. Outlined: 1px `control-border`, secondary text. Toggle chip, selected: `control-hover-bg`, strong text, `aria-pressed`. Semantic chips keep their 700 fill with a text label |
+| Tabs | 40px, 14px, sentence case. Hover: `control-hover-bg`. Selected: strong text and a 2px strong-colour indicator; `role="tab"` with `aria-selected` |
+| Dialog, drawer | Square, `card` background, 1px card border, 24px padding, no shadow, glow or blur. Scrim `rgba(0, 0, 0, 0.6)` (`dialog.scrim`). Footer buttons are the 40px default. Escape closes it and focus moves inside |
+| Focus | As in [Focus](#focus): 2px ring, 4px outside. Where a parent clips the ring (tabs, menu rows, list rows, card action areas) draw it 2px inside with `outline-offset: -2px` (`focus.insetOffset`). Never removed |
+
+---
+
 ## Imagery and composition
 
 - Treat each standalone graphic as the strongest hero section of a landing page: one clear message, one deliberate focal point, and room for both to breathe.
@@ -537,7 +602,7 @@ Add motion only when it helps explain or navigate a real interaction. Animate `t
 
 ## Tokens
 
-`tokens/sqrdao.css` carries every value on this page as custom properties, with a `[data-theme="light"]` block that re-points everything theme-dependent (colours, button, outline, link, card, select and focus). Import it rather than transcribing hexes. See [`tokens/README.md`](tokens/README.md).
+`tokens/sqrdao.css` carries every value on this page as custom properties, with a `[data-theme="light"]` block that re-points everything theme-dependent (colours, button, outline, link, card, select, control, chip, dialog and focus). Import it rather than transcribing hexes. See [`tokens/README.md`](tokens/README.md).
 
 ```css
 @import "tokens/sqrdao.css";

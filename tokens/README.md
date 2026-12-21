@@ -42,7 +42,7 @@ Import the CSS and read the custom properties, rather than pasting hexes into a 
 sqrDAO ships a light mode as a `[data-theme="light"]` block in the same file, so setting
 `data-theme="light"` on a container re-points the same variables: the palette *and* the
 components (`--component-button-*`, `--component-button-outline-*`, `--component-text-link-*`,
-`--component-card-*`, `--component-select-*`, `--component-focus-*`).
+`--component-card-*`, `--component-select-*`, `--component-control-*`, `--component-chip-*`, `--component-dialog-*`, `--component-focus-*`).
 
 sqrDAO v2.0.0 retired the gold UI tokens (`--color-accent`, `--color-accent-hover`,
 `--color-gold-ink`, `--color-accent-tint`) and the teal `--secondary-accent-*`. They are still
