@@ -25,7 +25,7 @@ One core system plus three sub-brand systems, each with its own palette and type
 | If the work is for... | Use system | Reference file | Identity in one line |
 |---|---|---|---|
 | sqrDAO, sqrFUND, sqrVOICE, sqrNODE, sqrBUIDL, sqrAI, or anything ecosystem-level (default) | **sqrDAO** | `references/sqrdao.md` | Monochrome and editorial: `#080808`, Inter, light monochrome buttons; colour only from sub-brand accents and real photos |
-| YouAI product | **sqrDAO** | `references/sqrdao.md`, then `references/youai.md` | sqrDAO v2 with no tokens of its own; `youai.md` adds the product-UI rules (button sizes, chips, tabs, dialogs, sqrAI `#A4FB0E` as a rare fill) |
+| YouAI product | **sqrDAO** | `references/sqrdao.md`, then `references/youai.md` | sqrDAO v2 with no tokens of its own, including its Product UI section (button sizes, hover fills, chips, tabs, dialogs, focus); `youai.md` adds YouAI's own notes (sqrAI `#A4FB0E` as a rare fill); where the two differ, Product UI wins |
 | Da Nang Blockchain Hub | **Da Nang Hub** | `references/danang-hub.md` | Warm, builders-first; amber/gold (`#FFA406`), glassmorphism, dark + light peach themes |
 | EMpower Founders Residency | **EMpower** | `references/empower-residency.md` | Light-first; near-white canvas, single mint accent (`#aeffc8`), four-point sparkle motif |
 | Web3 Builders' Summit / W3BS / LFBUIDL | **Summit** | `references/summit.md` | Pure-black event brand; gold (`#FFB800`) CTAs, dog-ear clipped corners, Anton display |
@@ -62,6 +62,7 @@ Philosophy: **monochrome, editorial, specific.** Black, white and grey carry the
 | Button fill / ink / hover | `#EEEEEC` / `#111111` / `#D3D3D1` | `#181818` / `#FFFFFF` / `#393939` |
 | Control border (outline button, link underline) | `#737373` | `#777777` |
 | Focus ring | `#FFFFFF` | `#181818` |
+| Hover and selected fill (product UI, transparent controls) | `#303030` | `#E4E0D6` |
 
 **BUIDL Stack accents**, the only accent colours in the core system: sqrNODE `#DA94FF` (nodes, staking, infrastructure), sqrBUIDL `#FFD800` (accelerator, BUIDL-athons, builder programs), sqrAI `#A4FB0E` (agents, AI tools, automation). Ink on them is `#111111` (`on-accent`); white text fails on all three. Use one only when that sub-brand is the story, with its official mark, in one or two purposeful areas (a CTA, key phrase, data point or background plane), on the unchanged monochrome base. For a comparison of all three, give each its own labelled area; never blend them into a gradient.
 
@@ -86,7 +87,8 @@ Semantic colours: 700 shades are fills (info `#0066CC`, success `#009900`, warni
 - **Card:** square corners, flat, padding 22px; `#191919` on `#4A4A4A` border with `#E8E8E8` text in dark, `#F6F5F2` on `#AAAAAA` with `#161616` in light.
 - **Select:** square, 1px `control-border` on `background` with `text-primary` text, hover border `text-secondary`. Native arrow off (`appearance: none`), replaced by a 12×6px `currentColor` chevron of 1.5px strokes drawn with two gradients, 14px from the right border, `padding-right: 36px`. Set the fill with `background-color`, never the `background` shorthand (it drops the chevron).
 - **Nav:** 14px, 0.65 opacity at rest; current item full opacity, strong text, a 6px `currentColor` square before it, and `aria-current`.
-- **Focus:** `2px solid` focus ring, 4px offset, on `:focus-visible`.
+- **Focus:** `2px solid` focus ring, 4px offset, on `:focus-visible`; 2px inside (`-2px` offset) where a parent clips it.
+- **Product UI (signed-in apps: YouAI, sqrHQ, sqrMEDIA):** controls come in three heights, compact 32px / 13px, default 40px / 14px, large 48px / 16px (the website button), for buttons, inputs, selects and tabs; chips are 24px. Inputs, selects, chips, tabs, menus and dialogs are square (buttons keep 4px), flat, no shadow, glow or blur. 12px is the smallest text. `control-hover-bg` is the hover and selected fill for transparent controls (not the primary button): text and border go `text-strong` on it, and selected also needs `aria-*` plus a visible cue hover never shows (a checkmark, or a 2px strong-colour bar), since hover has the same fill and strong text. Tabs: strong text and a 2px indicator when selected. Dialogs: square, card border, 24px padding, `rgba(0,0,0,0.6)` scrim.
 - **Layout:** full-bleed editorial grid, gutter `clamp(20px, 5vw, 80px)`, sections 48px top padding. Pattern: small eyebrow near the top rule, large heading, readable intro, then imagery, lists or cards. Desktop first, stepping down at 1100, 900, 760 (main mobile switch) and 420px.
 
 Full component, motion, contrast and migration detail is in `references/sqrdao.md`.
