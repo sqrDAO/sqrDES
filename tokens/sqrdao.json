@@ -253,6 +253,9 @@
       "border": "1px solid #777777",
       "hoverBorderColor": "#4D4D4D"
     },
+    "control": {
+      "hoverBackground": "var(--color-control-hover-bg)"
+    },
     "focus": {
       "outline": "2px solid #181818"
     }

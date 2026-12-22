@@ -241,6 +241,9 @@ components-light:
     color: "#181818"
     border: "1px solid #777777"
     hoverBorderColor: "#4D4D4D"
+  # Repeated so a light container inside a dark page resolves it to the light value.
+  control:
+    hoverBackground: "var(--color-control-hover-bg)"
   focus:
     outline: "2px solid #181818"
 ---
@@ -519,7 +522,7 @@ The homepage hero pairs the "BUIDL Web3 from Vietnam" headline and body with a l
 
 ## Product UI
 
-sqrdao.com is a marketing site, so everything above is written for one large button and a few controls. A signed-in app (YouAI, sqrHQ, sqrMEDIA) is dense: toolbars, tables, filters, drawers. This section is the shared rulebook for those apps; where it differs from [Components](#components), the app follows this section and the website follows Components.
+sqrdao.com is a marketing site, so everything above is written for one large button and a few controls. A signed-in app (YouAI, sqrHQ, sqrMEDIA) is dense: toolbars, tables, filters, drawers. This section is the shared rulebook for those apps; where it differs from [Components](#components), the app follows this section and the website follows Components. It also wins over an app's own notes, such as [youai/DESIGN.md](youai/DESIGN.md), until those are updated (YouAI: sqrDAO/YouAI#490).
 
 ### Control sizes
 
@@ -540,14 +543,14 @@ The three heights apply to buttons, inputs, selects and tabs, so controls in one
 `control-hover-bg` is `#303030` in dark and `#E4E0D6` in light. It is the one fill for **hover and selected** on **transparent** controls: outline and inline buttons, tabs, menu items, list and table rows, toggle chips. The primary button does not use it; it keeps `control-hover`.
 
 - **Text and border move too.** On the fill, text goes to `text-strong`, and a `control-border` goes to `text-strong`: `#737373` on `#303030` is 2.8:1, under the 3:1 a UI component needs.
-- **Selected is more than a fill.** A selected row you are also hovering looks the same as a hover, so selected carries a second signal beside the fill: strong text and `aria-pressed`, `aria-selected` or `aria-current`; tabs add the 2px indicator, selectable cards a checked control or label.
+- **Selected is more than a fill.** A selected row you are also hovering looks the same as a hover, so selected needs a visible cue that hover never shows, plus `aria-pressed`, `aria-selected` or `aria-current`: tabs a 2px indicator, menu items and rows a 2px strong-colour bar on the leading edge or a checkmark, toggle chips a checkmark, selectable cards a checked control or label. Strong text alone is not enough, since hover has it too.
 - **Put it on `background` or a card.** `#303030` is 1.2:1 against `surface`, and in light `#E4E0D6` is the `section-alt` colour and 1.1:1 against `surface`. On those planes the fill disappears, so rely on strong text and the border change there.
 
 ### Chips, tabs, dialogs, focus
 
 | Component | Rule |
 |-----------|------|
-| Chip | Square, 24px, 12px text. Default: `surface` fill. Outlined: 1px `control-border`, secondary text. Toggle chip, selected: `control-hover-bg`, strong text, `aria-pressed`. Semantic chips keep their 700 fill with a text label |
+| Chip | Square, 24px, 12px text. Default: `surface` fill. Outlined: 1px `control-border`, secondary text. Toggle chip, selected: `control-hover-bg`, strong text, a checkmark, `aria-pressed`. Semantic chips keep their 700 fill with a text label |
 | Tabs | 40px, 14px, sentence case. Hover: `control-hover-bg`. Selected: strong text and a 2px strong-colour indicator; `role="tab"` with `aria-selected` |
 | Dialog, drawer | Square, `card` background, 1px card border, 24px padding, no shadow, glow or blur. Scrim `rgba(0, 0, 0, 0.6)` (`dialog.scrim`). Footer buttons are the 40px default. Escape closes it and focus moves inside |
 | Focus | As in [Focus](#focus): 2px ring, 4px outside. Where a parent clips the ring (tabs, menu rows, list rows, card action areas) draw it 2px inside with `outline-offset: -2px` (`focus.insetOffset`). Never removed |

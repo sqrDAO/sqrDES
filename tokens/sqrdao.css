@@ -187,5 +187,6 @@
   --component-select-color: #181818;
   --component-select-border: 1px solid #777777;
   --component-select-hover-border-color: #4D4D4D;
+  --component-control-hover-background: var(--color-control-hover-bg);
   --component-focus-outline: 2px solid #181818;
 }
