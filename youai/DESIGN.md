@@ -60,7 +60,8 @@ All values are in `src/styles/sqrdao-tokens.css`. Roles used most:
 |------|-------|------|--------------|
 | Canvas | `--color-background` | `#080808` | Page, app bar, drawer, inputs |
 | Card | `--component-card-background` | `#191919` | Cards, dialogs, menus, toasts (`background.paper`) |
-| Inset / hover | `--color-shape`, `--color-surface` | `#1B1B1B`, `#222222` | `background.elevation1`, `elevation2`; hover rows, selected fill, default chips |
+| Inset | `--color-shape`, `--color-surface` | `#1B1B1B`, `#222222` | `background.elevation1`, `elevation2`; inset panels, default chips |
+| Hover / selected | `--color-control-hover-bg` | `#303030` | Hover and selected fill on transparent controls (`action.hover`, `--youai-bg-hover`) |
 | Line | `--color-line` | `#383838` | Dividers, table rows (decorative, 1.7:1) |
 | Control border | `--color-control-border` | `#737373` | Inputs, outline buttons, chips, anything clickable (4.2:1) |
 | Text | `--color-text-primary` | `#D3D3D3` | Headings and body |
@@ -117,15 +118,17 @@ JetBrains Mono only for code, IDs, tokens and raw agent output.
 | Component | Rule |
 |-----------|------|
 | Button, primary | `variant="contained"`: control fill and ink, 4px radius, no shadow. Hover `#D3D3D1`, active `#BDBDBB` |
-| Button, outline | `variant="outlined"` or `variant="quiet"`: transparent, control border; hover moves border and text to strong |
-| Button, inline | `variant="text"`: secondary text, surface fill on hover |
+| Button, outline | `variant="outlined"` or `variant="quiet"`: transparent, control border; hover fills with `control-hover-bg` and moves border and text to strong |
+| Button, inline | `variant="text"`: secondary text, `control-hover-bg` fill on hover |
 | Button sizes | `large` 48px / 16px (the sqrDAO website button), default 40px / 14px, `small` 32px / 13px |
 | Card, Paper | Square, flat, 1px border. No accent stripe, no hover border, no glow |
-| Selectable card | `selectableCardSx`: strong border and surface fill when selected; the card also shows a checked control or label |
-| Input, Select | Square, canvas fill, control border; hover border is secondary text; focus is a 2px focus-ring border |
-| Chip | Square. Default: surface fill. Outlined: control border, secondary text. Semantic colours keep their fills |
-| Tabs | Sentence case, 14px; selected tab is strong text with a 2px strong indicator |
-| Dialog | Square, card border, plain `rgba(0,0,0,0.85)` scrim. No glow, no blur |
+| Selectable card | `selectableCardSx`: strong border and `control-hover-bg` fill when selected; the card also shows a checkmark or checked control |
+| Input, Select | Square, canvas fill, control border, 40px / 14px (`size="small"` 32px / 13px); hover border is secondary text; focus is a 2px focus-ring border. The floating label shrinks to exactly 12px. On iOS the typed text is 16px, or Safari zooms the page on focus |
+| Chip | Square, 24px, 12px text. Default: surface fill. Outlined: control border, secondary text. Semantic colours keep their fills. Toggle chip, selected: `control-hover-bg`, strong text, a checkmark, `aria-pressed` |
+| Toggle button | 40px (`small` 32px); hover and selected are `control-hover-bg`; selected adds a 2px strong bar at the bottom |
+| Menu item, row | Hover and selected are `control-hover-bg` with strong text; a selected menu item adds a 2px strong bar on the left |
+| Tabs | 40px, sentence case, 14px; hover is `control-hover-bg`; selected tab is strong text with a 2px strong indicator. Twin configuration tabs are 52px: they reserve a second line for "Edited" / "Needs input" |
+| Dialog | Square, card border, plain `rgba(0, 0, 0, 0.6)` scrim in both themes (drawers too). No glow, no blur |
 | Link | Inherits the text colour, underlined in the control border; strong on hover |
 | Focus | `2px solid` focus-ring token on every interactive element, 4px outside; drawn 2px inside for tabs, menu rows and card action areas, whose parents clip. Never removed |
 
@@ -140,12 +143,13 @@ not specify; each is a deliberate choice, built only from existing tokens:
   (landing CTAs, auth forms) and uses 40px and 32px steps in toolbars and tables.
 - **Breakpoints.** MUI's minimum-width breakpoints (600 / 900 / 1200 / 1536) stay; the
   site's max-width steps describe its own layouts.
-- **Hover and selected fills.** `--color-surface` on cards and rows.
-- **Dialogs, chips, tabs, tooltips, menus.** Not in the sqrDAO document; they follow the
-  card and select rules (square, flat, control border).
+- **Hover and selected fills, dialogs, chips, tabs.** Not decided here: sqrDES defines them
+  under [*Product UI*](https://github.com/sqrDAO/sqrDES/blob/main/DESIGN.md#product-ui).
+  Follow sqrDES; `frontend/src/styles/sqrdao-tokens.css`
+  is its vendored copy.
+- **Tooltips, menus.** Not in the sqrDAO document; they follow the card and select rules
+  (square, flat, control border).
 - **Text sizes below 14px.** 12px is the floor, for labels and captions.
-
-If sqrDES later defines any of these, follow sqrDES.
 
 ---
 
@@ -159,11 +163,14 @@ keeps one entrance animation on the example card and a scroll reveal, both `opac
 
 ## Light mode
 
-Not switched on. The values are ready: `sqrdao-tokens.css` re-points every colour, card,
-control and focus value under `[data-theme="light"]`, and `createAppTheme('light')` builds
-the matching MUI theme. To ship it, set `<html data-theme="light">` **and** pass `'light'`
-to `createAppTheme()` from the same piece of state. Do not key either half off
-`prefers-color-scheme` alone: the two would disagree.
+Users pick Light, Dark (the default) or System. `sqrdao-tokens.css` re-points every colour,
+card, control and focus value under `[data-theme="light"]`, and `createAppTheme('light')`
+builds the matching MUI theme. `ThemeModeProvider` (`src/contexts/ThemeModeContext.tsx`)
+drives both from one piece of state; read or change it only through `useThemeMode()`. Do not
+key either half off `prefers-color-scheme` alone: the two would disagree.
+
+In light mode `warning.main` is the text shade `#666600`, because the 700 fill is only 2.8:1
+on the light card.
 
 ---
 
